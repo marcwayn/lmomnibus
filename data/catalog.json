@@ -2175,7 +2175,7 @@
       [
         "Standard",
         {
-          "input": "0.0434000000",
+          "input": "0.0456000000",
           "output": "0.3000000",
           "cache_read": "0.035000000",
           "cache_write": null,
@@ -2271,9 +2271,9 @@
       [
         "Standard",
         {
-          "input": "0.9000000",
-          "output": "1.5000000",
-          "cache_read": "0.2000000",
+          "input": "1.28000000",
+          "output": "2.56000000",
+          "cache_read": "0.108000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -2315,9 +2315,9 @@
       [
         "Standard",
         {
-          "input": "1.32000000",
-          "output": "3.96000000",
-          "cache_read": "0.044000000",
+          "input": "0.111000000",
+          "output": "4.44000000",
+          "cache_read": "0.097000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -2355,9 +2355,9 @@
       [
         "Standard",
         {
-          "input": "0.0498000000",
-          "output": "0.1992000000",
-          "cache_read": "0.000996000000",
+          "input": "0.0507000000",
+          "output": "0.2028000000",
+          "cache_read": "0.001014000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -4282,9 +4282,9 @@
       [
         "Standard",
         {
-          "input": "0.06000000",
-          "output": "0.18000000",
-          "cache_read": "0.012000000",
+          "input": "0.075000000",
+          "output": "0.225000000",
+          "cache_read": "0.015000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -4594,7 +4594,7 @@
     },
     "knowledge_cutoff": "2023-12-31",
     "context_tokens": 131072,
-    "max_output_tokens": 16384,
+    "max_output_tokens": 117964,
     "modality": "text->text",
     "capabilities": {
       "tools": true,
@@ -4606,9 +4606,9 @@
       [
         "Standard",
         {
-          "input": "0.02000000",
-          "output": "0.04000000",
-          "cache_read": null,
+          "input": "0.05000000",
+          "output": "0.08000000",
+          "cache_read": "0.025000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -5801,46 +5801,6 @@
     "reasoning_mandatory": false
   },
   {
-    "key": "mistralai/mistral-medium-3",
-    "display_name": "Mistral Medium 3",
-    "vendor_key": "mistralai",
-    "vendor_name": "Mistral AI",
-    "released": {
-      "year": 2025,
-      "month": 5
-    },
-    "knowledge_cutoff": "2025-03-31",
-    "context_tokens": 131072,
-    "max_output_tokens": 104857,
-    "modality": "text+image+file->text",
-    "capabilities": {
-      "tools": true,
-      "reasoning": false,
-      "structured_output": true
-    },
-    "scores": null,
-    "rates": [
-      [
-        "Standard",
-        {
-          "input": "0.44000000",
-          "output": "2.2000000",
-          "cache_read": "0.044000000",
-          "cache_write": null,
-          "tiers": [],
-          "promo": null,
-          "cache_write_1h": null
-        }
-      ]
-    ],
-    "provenance": "Aggregate",
-    "listed_on": "2025-05-07",
-    "retires_on": null,
-    "open_weights": false,
-    "hf_id": null,
-    "reasoning_mandatory": false
-  },
-  {
     "key": "mistralai/mistral-medium-3-5",
     "display_name": "Mistral Medium 3.5",
     "vendor_key": "mistralai",
@@ -5894,46 +5854,6 @@
     "retires_on": "2027-01-31",
     "open_weights": true,
     "hf_id": "mistralai/Mistral-Medium-3.5-128B",
-    "reasoning_mandatory": false
-  },
-  {
-    "key": "mistralai/mistral-medium-3.1",
-    "display_name": "Mistral Medium 3.1",
-    "vendor_key": "mistralai",
-    "vendor_name": "Mistral AI",
-    "released": {
-      "year": 2025,
-      "month": 8
-    },
-    "knowledge_cutoff": "2025-06-30",
-    "context_tokens": 131072,
-    "max_output_tokens": 104857,
-    "modality": "text+image+file->text",
-    "capabilities": {
-      "tools": true,
-      "reasoning": false,
-      "structured_output": true
-    },
-    "scores": null,
-    "rates": [
-      [
-        "Standard",
-        {
-          "input": "0.44000000",
-          "output": "2.2000000",
-          "cache_read": "0.044000000",
-          "cache_write": null,
-          "tiers": [],
-          "promo": null,
-          "cache_write_1h": null
-        }
-      ]
-    ],
-    "provenance": "Aggregate",
-    "listed_on": "2025-08-13",
-    "retires_on": null,
-    "open_weights": false,
-    "hf_id": null,
     "reasoning_mandatory": false
   },
   {
@@ -6379,126 +6299,6 @@
     "open_weights": true,
     "hf_id": "moondream/moondream3.1-9B-A2B",
     "reasoning_mandatory": false
-  },
-  {
-    "key": "moonshotai/kimi-k2",
-    "display_name": "Kimi K2 0711",
-    "vendor_key": "moonshotai",
-    "vendor_name": "Moonshot AI",
-    "released": {
-      "year": 2025,
-      "month": 7
-    },
-    "knowledge_cutoff": "2024-12-31",
-    "context_tokens": 131072,
-    "max_output_tokens": 98304,
-    "modality": "text->text",
-    "capabilities": {
-      "tools": true,
-      "reasoning": false,
-      "structured_output": false
-    },
-    "scores": null,
-    "rates": [
-      [
-        "Standard",
-        {
-          "input": "0.57000000",
-          "output": "2.3000000",
-          "cache_read": null,
-          "cache_write": null,
-          "tiers": [],
-          "promo": null,
-          "cache_write_1h": null
-        }
-      ]
-    ],
-    "provenance": "Aggregate",
-    "listed_on": "2025-07-11",
-    "retires_on": null,
-    "open_weights": true,
-    "hf_id": "moonshotai/Kimi-K2-Instruct",
-    "reasoning_mandatory": false
-  },
-  {
-    "key": "moonshotai/kimi-k2-0905",
-    "display_name": "Kimi K2 0905",
-    "vendor_key": "moonshotai",
-    "vendor_name": "Moonshot AI",
-    "released": {
-      "year": 2025,
-      "month": 9
-    },
-    "knowledge_cutoff": "2024-12-31",
-    "context_tokens": 262144,
-    "max_output_tokens": 98304,
-    "modality": "text->text",
-    "capabilities": {
-      "tools": true,
-      "reasoning": false,
-      "structured_output": true
-    },
-    "scores": null,
-    "rates": [
-      [
-        "Standard",
-        {
-          "input": "0.6000000",
-          "output": "2.5000000",
-          "cache_read": null,
-          "cache_write": null,
-          "tiers": [],
-          "promo": null,
-          "cache_write_1h": null
-        }
-      ]
-    ],
-    "provenance": "Aggregate",
-    "listed_on": "2025-09-04",
-    "retires_on": null,
-    "open_weights": true,
-    "hf_id": "moonshotai/Kimi-K2-Instruct-0905",
-    "reasoning_mandatory": false
-  },
-  {
-    "key": "moonshotai/kimi-k2-thinking",
-    "display_name": "Kimi K2 Thinking",
-    "vendor_key": "moonshotai",
-    "vendor_name": "Moonshot AI",
-    "released": {
-      "year": 2025,
-      "month": 11
-    },
-    "knowledge_cutoff": null,
-    "context_tokens": 262144,
-    "max_output_tokens": 98304,
-    "modality": "text->text",
-    "capabilities": {
-      "tools": true,
-      "reasoning": true,
-      "structured_output": true
-    },
-    "scores": null,
-    "rates": [
-      [
-        "Standard",
-        {
-          "input": "0.6000000",
-          "output": "2.5000000",
-          "cache_read": "0.15000000",
-          "cache_write": null,
-          "tiers": [],
-          "promo": null,
-          "cache_write_1h": null
-        }
-      ]
-    ],
-    "provenance": "Aggregate",
-    "listed_on": "2025-11-06",
-    "retires_on": null,
-    "open_weights": true,
-    "hf_id": "moonshotai/Kimi-K2-Thinking",
-    "reasoning_mandatory": true
   },
   {
     "key": "moonshotai/kimi-k2.5",
@@ -7255,9 +7055,9 @@
       [
         "Standard",
         {
-          "input": "0.07000000",
+          "input": "0.05000000",
           "output": "0.2000000",
-          "cache_read": "0.04000000",
+          "cache_read": "0.01000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -13532,7 +13332,7 @@
       "month": 5
     },
     "knowledge_cutoff": null,
-    "context_tokens": 262144,
+    "context_tokens": 256000,
     "max_output_tokens": 230400,
     "modality": "text+image+video->text",
     "capabilities": {
@@ -13737,7 +13537,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 262144,
-    "max_output_tokens": 235929,
+    "max_output_tokens": 128000,
     "modality": "text->text",
     "capabilities": {
       "tools": true,
@@ -13749,9 +13549,9 @@
       [
         "Standard",
         {
-          "input": "0.14000000",
-          "output": "0.58000000",
-          "cache_read": "0.035000000",
+          "input": "0.0825000000",
+          "output": "0.33000000",
+          "cache_read": "0.020625000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -14020,7 +13820,7 @@
       "month": 7
     },
     "knowledge_cutoff": null,
-    "context_tokens": 524288,
+    "context_tokens": 1048576,
     "max_output_tokens": 471859,
     "modality": "text+image+audio->text",
     "capabilities": {
@@ -14870,46 +14670,6 @@
     "reasoning_mandatory": false
   },
   {
-    "key": "xiaomi/mimo-v2.5-pro",
-    "display_name": "MiMo-V2.5-Pro",
-    "vendor_key": "xiaomi",
-    "vendor_name": "Xiaomi",
-    "released": {
-      "year": 2026,
-      "month": 4
-    },
-    "knowledge_cutoff": null,
-    "context_tokens": 262144,
-    "max_output_tokens": 235929,
-    "modality": "text->text",
-    "capabilities": {
-      "tools": true,
-      "reasoning": true,
-      "structured_output": true
-    },
-    "scores": null,
-    "rates": [
-      [
-        "Standard",
-        {
-          "input": "0.48000000",
-          "output": "1.8000000",
-          "cache_read": "0.096000000",
-          "cache_write": null,
-          "tiers": [],
-          "promo": null,
-          "cache_write_1h": null
-        }
-      ]
-    ],
-    "provenance": "Aggregate",
-    "listed_on": "2026-04-22",
-    "retires_on": null,
-    "open_weights": true,
-    "hf_id": "XiaomiMiMo/MiMo-V2.5-Pro",
-    "reasoning_mandatory": false
-  },
-  {
     "key": "xiaomi/mimo-v2.6-flash",
     "display_name": "MiMo-V2.6-Flash",
     "vendor_key": "xiaomi",
@@ -15556,7 +15316,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 1048576,
-    "max_output_tokens": 131072,
+    "max_output_tokens": 943717,
     "modality": "text+image+video->text",
     "capabilities": {
       "tools": true,
@@ -15572,8 +15332,8 @@
       [
         "Standard",
         {
-          "input": "0.0399000000",
-          "output": "0.074000000",
+          "input": "0.15000000",
+          "output": "0.5000000",
           "cache_read": "0.03000000",
           "cache_write": null,
           "tiers": [],
