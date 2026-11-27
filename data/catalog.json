@@ -2215,7 +2215,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 1048576,
-    "max_output_tokens": 393216,
+    "max_output_tokens": 262144,
     "modality": "text+image->text",
     "capabilities": {
       "tools": true,
@@ -2227,9 +2227,9 @@
       [
         "Standard",
         {
-          "input": "0.44000000",
-          "output": "1.32000000",
-          "cache_read": "0.028000000",
+          "input": "0.2156000000",
+          "output": "0.6468000000",
+          "cache_read": "0.00686000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -2271,8 +2271,8 @@
       [
         "Standard",
         {
-          "input": "0.82148000000",
-          "output": "1.5381000000",
+          "input": "0.78599000000",
+          "output": "1.5712000000",
           "cache_read": "0.2000000",
           "cache_write": null,
           "tiers": [],
@@ -2299,7 +2299,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 1048576,
-    "max_output_tokens": 943718,
+    "max_output_tokens": 393216,
     "modality": "text->text",
     "capabilities": {
       "tools": true,
@@ -2315,9 +2315,9 @@
       [
         "Standard",
         {
-          "input": "0.111000000",
-          "output": "4.44000000",
-          "cache_read": "0.097000000",
+          "input": "0.0999000000",
+          "output": "5.000000",
+          "cache_read": "0.0999000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -3898,7 +3898,7 @@
     },
     "knowledge_cutoff": "2024-08-31",
     "context_tokens": 131072,
-    "max_output_tokens": 117964,
+    "max_output_tokens": 16384,
     "modality": "text+image->text",
     "capabilities": {
       "tools": true,
@@ -3911,8 +3911,8 @@
         "Standard",
         {
           "input": "0.08000000",
-          "output": "0.45000000",
-          "cache_read": "0.04000000",
+          "output": "0.16000000",
+          "cache_read": null,
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -3938,7 +3938,7 @@
     },
     "knowledge_cutoff": "2024-08-31",
     "context_tokens": 131072,
-    "max_output_tokens": 117964,
+    "max_output_tokens": 16384,
     "modality": "text+image->text",
     "capabilities": {
       "tools": false,
@@ -3950,9 +3950,9 @@
       [
         "Standard",
         {
-          "input": "0.04000000",
-          "output": "0.05000000",
-          "cache_read": "0.02000000",
+          "input": "0.05000000",
+          "output": "0.1000000",
+          "cache_read": null,
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -3985,7 +3985,11 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": null,
+    "scores": {
+      "intelligence": 4,
+      "coding": null,
+      "agentic": null
+    },
     "rates": [
       [
         "Standard",
@@ -4293,6 +4297,46 @@
     "retires_on": null,
     "open_weights": true,
     "hf_id": "inclusionAI/Ling-3.1-flash",
+    "reasoning_mandatory": false
+  },
+  {
+    "key": "inclusionai/ling-3.2-flash",
+    "display_name": "Ling 3.2 Flash",
+    "vendor_key": "inclusionai",
+    "vendor_name": "InclusionAI",
+    "released": {
+      "year": 2026,
+      "month": 11
+    },
+    "knowledge_cutoff": null,
+    "context_tokens": 1048576,
+    "max_output_tokens": 262144,
+    "modality": "text+image->text",
+    "capabilities": {
+      "tools": true,
+      "reasoning": true,
+      "structured_output": true
+    },
+    "scores": null,
+    "rates": [
+      [
+        "Standard",
+        {
+          "input": "0.3000000",
+          "output": "0.9000000",
+          "cache_read": "0.06000000",
+          "cache_write": null,
+          "tiers": [],
+          "promo": null,
+          "cache_write_1h": null
+        }
+      ]
+    ],
+    "provenance": "Aggregate",
+    "listed_on": "2026-11-13",
+    "retires_on": null,
+    "open_weights": true,
+    "hf_id": "inclusionAI/Ling-3.2-flash",
     "reasoning_mandatory": false
   },
   {
@@ -4710,7 +4754,7 @@
     },
     "knowledge_cutoff": "2023-12-31",
     "context_tokens": 131072,
-    "max_output_tokens": 115200,
+    "max_output_tokens": 32768,
     "modality": "text->text",
     "capabilities": {
       "tools": true,
@@ -4722,9 +4766,9 @@
       [
         "Standard",
         {
-          "input": "0.71000000",
-          "output": "0.71000000",
-          "cache_read": "0.71000000",
+          "input": "0.59000000",
+          "output": "0.79000000",
+          "cache_read": "0.295000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -4914,7 +4958,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 131072,
-    "max_output_tokens": 117964,
+    "max_output_tokens": 16384,
     "modality": "text+image->text",
     "capabilities": {
       "tools": true,
@@ -4930,8 +4974,8 @@
       [
         "Standard",
         {
-          "input": "0.35000000",
-          "output": "1.5000000",
+          "input": "0.3000000",
+          "output": "1.2000000",
           "cache_read": "0.04000000",
           "cache_write": null,
           "tiers": [],
@@ -6385,6 +6429,86 @@
     "reasoning_mandatory": false
   },
   {
+    "key": "moonshotai/kimi-k2",
+    "display_name": "Kimi K2 0711",
+    "vendor_key": "moonshotai",
+    "vendor_name": "Moonshot AI",
+    "released": {
+      "year": 2025,
+      "month": 7
+    },
+    "knowledge_cutoff": "2024-12-31",
+    "context_tokens": 131072,
+    "max_output_tokens": 98304,
+    "modality": "text->text",
+    "capabilities": {
+      "tools": true,
+      "reasoning": false,
+      "structured_output": false
+    },
+    "scores": null,
+    "rates": [
+      [
+        "Standard",
+        {
+          "input": "0.57000000",
+          "output": "2.3000000",
+          "cache_read": null,
+          "cache_write": null,
+          "tiers": [],
+          "promo": null,
+          "cache_write_1h": null
+        }
+      ]
+    ],
+    "provenance": "Aggregate",
+    "listed_on": "2025-07-11",
+    "retires_on": null,
+    "open_weights": true,
+    "hf_id": "moonshotai/Kimi-K2-Instruct",
+    "reasoning_mandatory": false
+  },
+  {
+    "key": "moonshotai/kimi-k2-0905",
+    "display_name": "Kimi K2 0905",
+    "vendor_key": "moonshotai",
+    "vendor_name": "Moonshot AI",
+    "released": {
+      "year": 2025,
+      "month": 9
+    },
+    "knowledge_cutoff": "2024-12-31",
+    "context_tokens": 262144,
+    "max_output_tokens": 98304,
+    "modality": "text->text",
+    "capabilities": {
+      "tools": true,
+      "reasoning": false,
+      "structured_output": true
+    },
+    "scores": null,
+    "rates": [
+      [
+        "Standard",
+        {
+          "input": "0.6000000",
+          "output": "2.5000000",
+          "cache_read": null,
+          "cache_write": null,
+          "tiers": [],
+          "promo": null,
+          "cache_write_1h": null
+        }
+      ]
+    ],
+    "provenance": "Aggregate",
+    "listed_on": "2025-09-04",
+    "retires_on": null,
+    "open_weights": true,
+    "hf_id": "moonshotai/Kimi-K2-Instruct-0905",
+    "reasoning_mandatory": false
+  },
+  {
     "key": "moonshotai/kimi-k2.5",
     "display_name": "Kimi K2.5",
     "vendor_key": "moonshotai",
@@ -6395,7 +6519,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 262144,
-    "max_output_tokens": 235929,
+    "max_output_tokens": 131072,
     "modality": "text+image->text",
     "capabilities": {
       "tools": true,
@@ -6407,9 +6531,9 @@
       [
         "Standard",
         {
-          "input": "0.5000000",
-          "output": "2.5000000",
-          "cache_read": "0.15000000",
+          "input": "0.6000000",
+          "output": "3.000000",
+          "cache_read": null,
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -12478,7 +12602,7 @@
       "month": 8
     },
     "knowledge_cutoff": null,
-    "context_tokens": 1048576,
+    "context_tokens": 1000000,
     "max_output_tokens": 65536,
     "modality": "text->text",
     "capabilities": {
@@ -13965,9 +14089,9 @@
       [
         "Standard",
         {
-          "input": "0.075000000",
-          "output": "0.3000000",
-          "cache_read": "0.015000000",
+          "input": "0.06000000",
+          "output": "0.24000000",
+          "cache_read": "0.012000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -15011,7 +15135,7 @@
       "month": 9
     },
     "knowledge_cutoff": "2025-03-31",
-    "context_tokens": 204800,
+    "context_tokens": 202752,
     "max_output_tokens": 131072,
     "modality": "text->text",
     "capabilities": {

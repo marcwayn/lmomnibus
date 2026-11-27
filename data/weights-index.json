@@ -1,4 +1,4 @@
-{"asOf":"2026-11-26","models":{
+{"asOf":"2026-11-27","models":{
 "aion-labs/aion-rp-llama-3.1-8b":{"status":"open","licence":"custom","licenceLabel":"Llama 3.1 licence","total":8030261248,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "anthracite-org/magnum-v4-72b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":72706203648,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "bytedance/ui-tars-1.5-7b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":8292166656,"active":null,"moe":false,"gated":false,"native":"bf16"},
@@ -34,6 +34,7 @@
 "inclusionai/ling-3.0-flash-vl":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":124848460496,"active":5500000000,"moe":true,"gated":false,"native":"bf16"},
 "inclusionai/ling-3.0-tiny":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":7893392800,"active":1381735840,"moe":true,"gated":false,"native":"bf16"},
 "inclusionai/ling-3.1-flash":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":572120680768,"active":24894533440,"moe":true,"gated":false,"native":"fp8"},
+"inclusionai/ling-3.2-flash":{"status":"unverified","licence":"unclassified","licenceLabel":"no licence named","total":0,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "inclusionai/lingsante-3.1-air-vl":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":124848460496,"active":5524048352,"moe":true,"gated":false,"native":"bf16"},
 "inference-net/schematron-v2-small":{"status":"unverified","licence":"unclassified","licenceLabel":"no licence named","total":0,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "inference-net/schematron-v2-turbo":{"status":"unverified","licence":"unclassified","licenceLabel":"no licence named","total":0,"active":null,"moe":false,"gated":false,"native":"bf16"},
@@ -68,6 +69,8 @@
 "mistralai/mistral-small-3.2-24b-instruct":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":24011361280,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "mistralai/mixtral-8x22b-instruct":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":140630071296,"active":39161468928,"moe":true,"gated":false,"native":"bf16"},
 "mistralai/voxtral-small-24b-2507":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":24261800960,"active":null,"moe":false,"gated":false,"native":"bf16"},
+"moonshotai/kimi-k2":{"status":"open","licence":"custom","licenceLabel":"modified MIT","total":1026408235864,"active":32000000000,"moe":true,"gated":false,"native":"fp8"},
+"moonshotai/kimi-k2-0905":{"status":"open","licence":"custom","licenceLabel":"modified MIT","total":1026408240256,"active":32861508736,"moe":true,"gated":false,"native":"fp8"},
 "moonshotai/kimi-k2.5":{"status":"open","licence":"custom","licenceLabel":"modified MIT","total":1026879376368,"active":32000000000,"moe":true,"gated":false,"native":"int4"},
 "moonshotai/kimi-k2.6":{"status":"open","licence":"custom","licenceLabel":"modified MIT","total":1026879376368,"active":32861500928,"moe":true,"gated":false,"native":"int4"},
 "moonshotai/kimi-k2.7-code":{"status":"open","licence":"custom","licenceLabel":"modified MIT","total":1026879376368,"active":32861500928,"moe":true,"gated":false,"native":"int4"},
