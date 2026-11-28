@@ -1,4 +1,4 @@
-{"asOf":"2026-11-27","models":{
+{"asOf":"2026-11-28","models":{
 "aion-labs/aion-rp-llama-3.1-8b":{"status":"open","licence":"custom","licenceLabel":"Llama 3.1 licence","total":8030261248,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "anthracite-org/magnum-v4-72b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":72706203648,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "bytedance/ui-tars-1.5-7b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":8292166656,"active":null,"moe":false,"gated":false,"native":"bf16"},
@@ -96,7 +96,6 @@
 "qwen/qwen2.5-vl-72b-instruct":{"status":"open","licence":"custom","licenceLabel":"qwen","total":73410777344,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "qwen/qwen3-14b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":14768307200,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "qwen/qwen3-235b-a22b-2507":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":235093634560,"active":22000000000,"moe":true,"gated":false,"native":"bf16"},
-"qwen/qwen3-235b-a22b-thinking-2507":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":235093634560,"active":22000000000,"moe":true,"gated":false,"native":"bf16"},
 "qwen/qwen3-30b-a3b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":30532122624,"active":3300000000,"moe":true,"gated":false,"native":"bf16"},
 "qwen/qwen3-30b-a3b-instruct-2507":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":30532122624,"active":3300000000,"moe":true,"gated":false,"native":"bf16"},
 "qwen/qwen3-32b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":32762123264,"active":null,"moe":false,"gated":false,"native":"bf16"},
