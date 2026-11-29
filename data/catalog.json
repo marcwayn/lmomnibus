@@ -6429,46 +6429,6 @@
     "reasoning_mandatory": false
   },
   {
-    "key": "moonshotai/kimi-k2",
-    "display_name": "Kimi K2 0711",
-    "vendor_key": "moonshotai",
-    "vendor_name": "Moonshot AI",
-    "released": {
-      "year": 2025,
-      "month": 7
-    },
-    "knowledge_cutoff": "2024-12-31",
-    "context_tokens": 131072,
-    "max_output_tokens": 98304,
-    "modality": "text->text",
-    "capabilities": {
-      "tools": true,
-      "reasoning": false,
-      "structured_output": false
-    },
-    "scores": null,
-    "rates": [
-      [
-        "Standard",
-        {
-          "input": "0.57000000",
-          "output": "2.3000000",
-          "cache_read": null,
-          "cache_write": null,
-          "tiers": [],
-          "promo": null,
-          "cache_write_1h": null
-        }
-      ]
-    ],
-    "provenance": "Aggregate",
-    "listed_on": "2025-07-11",
-    "retires_on": null,
-    "open_weights": true,
-    "hf_id": "moonshotai/Kimi-K2-Instruct",
-    "reasoning_mandatory": false
-  },
-  {
     "key": "moonshotai/kimi-k2-0905",
     "display_name": "Kimi K2 0905",
     "vendor_key": "moonshotai",
@@ -6711,9 +6671,9 @@
       [
         "Standard",
         {
-          "input": "0.2403000000",
-          "output": "8.4023000000",
-          "cache_read": "0.2000000",
+          "input": "0.253000000",
+          "output": "8.8000000",
+          "cache_read": "0.18000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -7163,7 +7123,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 262144,
-    "max_output_tokens": 16384,
+    "max_output_tokens": 235929,
     "modality": "text->text",
     "capabilities": {
       "tools": true,
@@ -7180,7 +7140,7 @@
         "Standard",
         {
           "input": "0.5000000",
-          "output": "2.2000000",
+          "output": "2.15000000",
           "cache_read": "0.1000000",
           "cache_write": null,
           "tiers": [],
@@ -10539,7 +10499,7 @@
     },
     "knowledge_cutoff": "2024-06-30",
     "context_tokens": 131072,
-    "max_output_tokens": 117964,
+    "max_output_tokens": 65536,
     "modality": "text->text",
     "capabilities": {
       "tools": true,
@@ -10551,9 +10511,9 @@
       [
         "Standard",
         {
-          "input": "0.03000000",
-          "output": "0.13000000",
-          "cache_read": "0.03000000",
+          "input": "0.075000000",
+          "output": "0.3000000",
+          "cache_read": "0.0375000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -12075,9 +12035,9 @@
       [
         "Standard",
         {
-          "input": "0.085000000",
-          "output": "0.125000000",
-          "cache_read": "0.0765000000",
+          "input": "0.078000000",
+          "output": "0.114000000",
+          "cache_read": "0.07000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -15388,9 +15348,9 @@
       [
         "Standard",
         {
-          "input": "0.62000000",
-          "output": "2.42000000",
-          "cache_read": "0.14000000",
+          "input": "0.007000000",
+          "output": "6.8000000",
+          "cache_read": "0.006000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
