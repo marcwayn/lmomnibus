@@ -1,4 +1,4 @@
-{"asOf":"2026-12-02","models":{
+{"asOf":"2026-12-03","models":{
 "aion-labs/aion-rp-llama-3.1-8b":{"status":"open","licence":"custom","licenceLabel":"Llama 3.1 licence","total":8030261248,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "amazon/ergo-1.0":{"status":"open","licence":"unclassified","licenceLabel":"amazon-ergo-open-weight-license","total":1105550933760,"active":38709216248,"moe":true,"gated":false,"native":"mxfp4"},
 "anthracite-org/magnum-v4-72b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":72706203648,"active":null,"moe":false,"gated":false,"native":"bf16"},
@@ -23,6 +23,7 @@
 "deepseek/deepseek-v4-pro-0813":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":1650497936906,"active":49781408099,"moe":true,"gated":false,"native":"fp4"},
 "deepseek/deepseek-v4.1-flash":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":763205315794,"active":16000000000,"moe":true,"gated":false,"native":"fp4"},
 "deepseek/deepseek-v4.1-flash-1017":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":763205315794,"active":16551273584,"moe":true,"gated":false,"native":"fp4"},
+"deepseek/deepseek-v4.1-flash-1017:tee":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":763205315794,"active":16551273584,"moe":true,"gated":false,"native":"fp4"},
 "google/gemma-2-27b-it":{"status":"open","licence":"custom","licenceLabel":"Gemma terms","total":27227128320,"active":null,"moe":false,"gated":true,"native":"bf16"},
 "google/gemma-3-12b-it":{"status":"open","licence":"custom","licenceLabel":"Gemma terms","total":12187325040,"active":null,"moe":false,"gated":true,"native":"bf16"},
 "google/gemma-3-27b-it":{"status":"open","licence":"custom","licenceLabel":"Gemma terms","total":27432406640,"active":null,"moe":false,"gated":true,"native":"bf16"},
@@ -35,7 +36,6 @@
 "inclusionai/ling-3.0-flash-vl":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":124848460496,"active":5500000000,"moe":true,"gated":false,"native":"bf16"},
 "inclusionai/ling-3.1-flash":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":572120680768,"active":24894533440,"moe":true,"gated":false,"native":"fp8"},
 "inclusionai/ling-3.2-air":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":127920654544,"active":5524048352,"moe":true,"gated":false,"native":"fp8"},
-"inclusionai/ling-3.2-flash":{"status":"unverified","licence":"unclassified","licenceLabel":"no licence named","total":0,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "inclusionai/lingsante-3.1-air-vl":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":124848460496,"active":5524048352,"moe":true,"gated":false,"native":"bf16"},
 "inference-net/schematron-v2-small":{"status":"unverified","licence":"unclassified","licenceLabel":"no licence named","total":0,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "inference-net/schematron-v2-turbo":{"status":"unverified","licence":"unclassified","licenceLabel":"no licence named","total":0,"active":null,"moe":false,"gated":false,"native":"bf16"},
@@ -70,7 +70,6 @@
 "mistralai/mistral-small-3.2-24b-instruct":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":24011361280,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "mistralai/mixtral-8x22b-instruct":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":140630071296,"active":39161468928,"moe":true,"gated":false,"native":"bf16"},
 "mistralai/voxtral-small-24b-2507":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":24261800960,"active":null,"moe":false,"gated":false,"native":"bf16"},
-"moonshotai/kimi-k2-0905":{"status":"open","licence":"custom","licenceLabel":"modified MIT","total":1026408240256,"active":32861508736,"moe":true,"gated":false,"native":"fp8"},
 "moonshotai/kimi-k2.5":{"status":"open","licence":"custom","licenceLabel":"modified MIT","total":1026879376368,"active":32000000000,"moe":true,"gated":false,"native":"int4"},
 "moonshotai/kimi-k2.6":{"status":"open","licence":"custom","licenceLabel":"modified MIT","total":1026879376368,"active":32861500928,"moe":true,"gated":false,"native":"int4"},
 "moonshotai/kimi-k2.7-code":{"status":"open","licence":"custom","licenceLabel":"modified MIT","total":1026879376368,"active":32861500928,"moe":true,"gated":false,"native":"int4"},
@@ -119,7 +118,6 @@
 "ricursiveai/ripple-65b-preview":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":64782689360,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "sao10k/l3-lunaris-8b":{"status":"open","licence":"custom","licenceLabel":"Llama 3 licence","total":8030261248,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "stepfun/step-3.7-flash":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":201365316160,"active":12012489792,"moe":true,"gated":false,"native":"bf16"},
-"stepfun/step-5-preview":{"status":"open","licence":"unclassified","licenceLabel":"other (see the repo)","total":604339504832,"active":28502929216,"moe":true,"gated":false,"native":"fp8"},
 "tencent/hy-mt2-1.8b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":2038515712,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "tencent/hy-mt2-30b-a3b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":30064725888,"active":3000000000,"moe":true,"gated":false,"native":"bf16"},
 "tencent/hy-mt2-7b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":8029540352,"active":null,"moe":false,"gated":false,"native":"bf16"},
@@ -150,5 +148,7 @@
 "z-ai/glm-5.1":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":753864139008,"active":41784728832,"moe":true,"gated":false,"native":"bf16"},
 "z-ai/glm-5.2":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":753329940480,"active":41250530304,"moe":true,"gated":false,"native":"bf16"},
 "z-ai/glm-5.3":{"status":"open","licence":"unclassified","licenceLabel":"glm-5.3","total":753329940480,"active":41250530304,"moe":true,"gated":false,"native":"fp8"},
-"z-ai/glm-5.3-flash":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":321323031390,"active":18000000000,"moe":true,"gated":false,"native":"fp8"}
+"z-ai/glm-5.3-flash":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":321323031390,"active":18000000000,"moe":true,"gated":false,"native":"fp8"},
+"z-ai/glm-5.3-flash:tee":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":321323031390,"active":18000000000,"moe":true,"gated":false,"native":"fp8"},
+"z-ai/glm-5.4":{"status":"unverified","licence":"unclassified","licenceLabel":"no licence named","total":0,"active":null,"moe":false,"gated":false,"native":"bf16"}
 }}

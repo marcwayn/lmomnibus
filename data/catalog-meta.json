@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "source": "OpenRouter /api/v1/models",
-  "models": 335,
+  "models": 331,
   "vendors": 54,
-  "scored_intelligence": 67,
+  "scored_intelligence": 69,
   "first_party": 7,
-  "aggregate": 328
+  "aggregate": 324
 }
