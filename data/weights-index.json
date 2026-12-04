@@ -1,4 +1,4 @@
-{"asOf":"2026-12-03","models":{
+{"asOf":"2026-12-04","models":{
 "aion-labs/aion-rp-llama-3.1-8b":{"status":"open","licence":"custom","licenceLabel":"Llama 3.1 licence","total":8030261248,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "amazon/ergo-1.0":{"status":"open","licence":"unclassified","licenceLabel":"amazon-ergo-open-weight-license","total":1105550933760,"active":38709216248,"moe":true,"gated":false,"native":"mxfp4"},
 "anthracite-org/magnum-v4-72b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":72706203648,"active":null,"moe":false,"gated":false,"native":"bf16"},
@@ -118,6 +118,7 @@
 "ricursiveai/ripple-65b-preview":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":64782689360,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "sao10k/l3-lunaris-8b":{"status":"open","licence":"custom","licenceLabel":"Llama 3 licence","total":8030261248,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "stepfun/step-3.7-flash":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":201365316160,"active":12012489792,"moe":true,"gated":false,"native":"bf16"},
+"stepfun/step-5":{"status":"unverified","licence":"unclassified","licenceLabel":"no licence named","total":0,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "tencent/hy-mt2-1.8b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":2038515712,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "tencent/hy-mt2-30b-a3b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":30064725888,"active":3000000000,"moe":true,"gated":false,"native":"bf16"},
 "tencent/hy-mt2-7b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":8029540352,"active":null,"moe":false,"gated":false,"native":"bf16"},
@@ -132,7 +133,6 @@
 "thinkingmachines/inkling-2-mini":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":26388646440,"active":null,"moe":true,"gated":false,"native":"fp4"},
 "thinkingmachines/inkling-2-small":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":594050672720,"active":null,"moe":true,"gated":false,"native":"fp4"},
 "thinkingmachines/inkling-small":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":265956439090,"active":12000000000,"moe":true,"gated":false,"native":"bf16"},
-"tngtech/deepseek-r1t2-chimera":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":684489845504,"active":37552297472,"moe":true,"gated":false,"native":"fp8"},
 "undi95/remm-slerp-l2-13b":{"status":"open","licence":"noncommercial","licenceLabel":"CC BY-NC 4.0","total":13015895702,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "xiaomi/mimo-v2.6-flash":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":310756322688,"active":15000000000,"moe":true,"gated":false,"native":"fp4"},
 "xiaomi/mimo-v2.6-flash-mopd":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":310756322688,"active":15472150720,"moe":true,"gated":false,"native":"fp4"},
