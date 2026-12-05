@@ -1,7 +1,6 @@
-{"asOf":"2026-12-04","models":{
+{"asOf":"2026-12-05","models":{
 "aion-labs/aion-rp-llama-3.1-8b":{"status":"open","licence":"custom","licenceLabel":"Llama 3.1 licence","total":8030261248,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "amazon/ergo-1.0":{"status":"open","licence":"unclassified","licenceLabel":"amazon-ergo-open-weight-license","total":1105550933760,"active":38709216248,"moe":true,"gated":false,"native":"mxfp4"},
-"anthracite-org/magnum-v4-72b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":72706203648,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "bytedance/ui-tars-1.5-7b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":8292166656,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "cognitivecomputations/dolphin-mistral-24b-venice-edition":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":24011361280,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "cohere/command-a":{"status":"open","licence":"noncommercial","licenceLabel":"CC BY-NC 4.0","total":111057580032,"active":null,"moe":false,"gated":true,"native":"bf16"},
@@ -111,6 +110,7 @@
 "qwen/qwen3.8-2.4t-a95b":{"status":"open","licence":"unclassified","licenceLabel":"qwen3.8-max","total":2446182725504,"active":95000000000,"moe":true,"gated":false,"native":"bf16"},
 "qwen/qwen3.8-27b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":27781427952,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "qwen/qwen3.8-flash":{"status":"open","licence":"custom","licenceLabel":"qwen-community-1.0","total":179999981459,"active":6000000000,"moe":true,"gated":false,"native":"bf16"},
+"qwen/qwen4-35b-a3b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":56823261843,"active":3000000000,"moe":true,"gated":false,"native":"bf16"},
 "radixark/daisyrose-27b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":27781427952,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "reflection/beam-1.0-501b-a23b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":501267612352,"active":23000000000,"moe":true,"gated":false,"native":"bf16"},
 "rekaai/reka-edge":{"status":"open","licence":"unclassified","licenceLabel":"reka-edge-2603-license","total":7128509568,"active":null,"moe":false,"gated":false,"native":"bf16"},
@@ -133,7 +133,7 @@
 "thinkingmachines/inkling-2-mini":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":26388646440,"active":null,"moe":true,"gated":false,"native":"fp4"},
 "thinkingmachines/inkling-2-small":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":594050672720,"active":null,"moe":true,"gated":false,"native":"fp4"},
 "thinkingmachines/inkling-small":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":265956439090,"active":12000000000,"moe":true,"gated":false,"native":"bf16"},
-"undi95/remm-slerp-l2-13b":{"status":"open","licence":"noncommercial","licenceLabel":"CC BY-NC 4.0","total":13015895702,"active":null,"moe":false,"gated":false,"native":"bf16"},
+"tngtech/deepseek-r1t2-chimera":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":684489845504,"active":37552297472,"moe":true,"gated":false,"native":"fp8"},
 "xiaomi/mimo-v2.6-flash":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":310756322688,"active":15000000000,"moe":true,"gated":false,"native":"fp4"},
 "xiaomi/mimo-v2.6-flash-mopd":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":310756322688,"active":15472150720,"moe":true,"gated":false,"native":"fp4"},
 "xiaomi/mimo-v2.6-pro":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":1024216603392,"active":42000000000,"moe":true,"gated":false,"native":"fp4"},
