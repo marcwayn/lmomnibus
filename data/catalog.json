@@ -2417,9 +2417,9 @@
       [
         "Standard",
         {
-          "input": "0.5815000000",
-          "output": "1.5239000000",
-          "cache_read": "0.22000000",
+          "input": "0.83669000000",
+          "output": "1.5369000000",
+          "cache_read": "0.2000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -2461,9 +2461,9 @@
       [
         "Standard",
         {
-          "input": "1.32000000",
-          "output": "3.96000000",
-          "cache_read": "0.044000000",
+          "input": "0.66000000",
+          "output": "1.98000000",
+          "cache_read": "0.022000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -2557,9 +2557,9 @@
       [
         "Standard",
         {
-          "input": "0.036000000",
-          "output": "0.5000000",
-          "cache_read": "0.01000000",
+          "input": "0.045000000",
+          "output": "0.25000000",
+          "cache_read": "0.0025000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -2657,9 +2657,9 @@
       [
         "Standard",
         {
-          "input": "0.3000000",
-          "output": "1.2000000",
-          "cache_read": "0.006000000",
+          "input": "0.15000000",
+          "output": "0.6000000",
+          "cache_read": "0.003000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -4217,9 +4217,9 @@
       [
         "Standard",
         {
-          "input": "0.0765000000",
-          "output": "0.2295000000",
-          "cache_read": "0.03825000000",
+          "input": "0.09000000",
+          "output": "0.27000000",
+          "cache_read": "0.045000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -5231,6 +5231,46 @@
     "reasoning_mandatory": true
   },
   {
+    "key": "meta/muse-ember-1.1",
+    "display_name": "Muse Ember 1.1",
+    "vendor_key": "meta",
+    "vendor_name": "Meta",
+    "released": {
+      "year": 2026,
+      "month": 12
+    },
+    "knowledge_cutoff": null,
+    "context_tokens": 1048576,
+    "max_output_tokens": 943718,
+    "modality": "text+image+file+audio+video->text",
+    "capabilities": {
+      "tools": true,
+      "reasoning": true,
+      "structured_output": true
+    },
+    "scores": null,
+    "rates": [
+      [
+        "Standard",
+        {
+          "input": "0.07000000",
+          "output": "0.35000000",
+          "cache_read": "0.002000000",
+          "cache_write": null,
+          "tiers": [],
+          "promo": null,
+          "cache_write_1h": null
+        }
+      ]
+    ],
+    "provenance": "Aggregate",
+    "listed_on": "2026-12-08",
+    "retires_on": null,
+    "open_weights": false,
+    "hf_id": null,
+    "reasoning_mandatory": true
+  },
+  {
     "key": "meta/muse-glimmer-30b",
     "display_name": "Muse Glimmer 30B",
     "vendor_key": "meta",
@@ -5781,9 +5821,9 @@
       [
         "Standard",
         {
-          "input": "0.15000000",
-          "output": "0.6000000",
-          "cache_read": "0.015000000",
+          "input": "0.075000000",
+          "output": "0.3000000",
+          "cache_read": "0.0075000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -11154,7 +11194,7 @@
     },
     "knowledge_cutoff": "2025-09-30",
     "context_tokens": 262144,
-    "max_output_tokens": 16384,
+    "max_output_tokens": 235929,
     "modality": "text->text",
     "capabilities": {
       "tools": true,
@@ -11166,9 +11206,9 @@
       [
         "Standard",
         {
-          "input": "0.09000000",
+          "input": "0.1000000",
           "output": "1.1000000",
-          "cache_read": null,
+          "cache_read": "0.07000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -11194,7 +11234,7 @@
     },
     "knowledge_cutoff": "2025-03-31",
     "context_tokens": 262144,
-    "max_output_tokens": 16384,
+    "max_output_tokens": 32768,
     "modality": "text+image->text",
     "capabilities": {
       "tools": true,
@@ -11206,9 +11246,9 @@
       [
         "Standard",
         {
-          "input": "0.2000000",
-          "output": "0.88000000",
-          "cache_read": "0.11000000",
+          "input": "0.21000000",
+          "output": "1.9000000",
+          "cache_read": "0.1000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -11434,7 +11474,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 262144,
-    "max_output_tokens": 235929,
+    "max_output_tokens": 131072,
     "modality": "text+image+video->text",
     "capabilities": {
       "tools": true,
@@ -11446,9 +11486,9 @@
       [
         "Standard",
         {
-          "input": "0.15000000",
-          "output": "1.000000",
-          "cache_read": "0.05000000",
+          "input": "0.065000000",
+          "output": "0.75000000",
+          "cache_read": "0.0325000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -12241,7 +12281,7 @@
     "max_output_tokens": 32768,
     "modality": "text+image+video->text",
     "capabilities": {
-      "tools": false,
+      "tools": true,
       "reasoning": true,
       "structured_output": true
     },
