@@ -1,4 +1,4 @@
-{"asOf":"2026-12-14","models":{
+{"asOf":"2026-12-16","models":{
 "aion-labs/aion-rp-llama-3.1-8b":{"status":"open","licence":"custom","licenceLabel":"Llama 3.1 licence","total":8030261248,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "amazon/ergo-1.0":{"status":"open","licence":"unclassified","licenceLabel":"amazon-ergo-open-weight-license","total":1105550933760,"active":38709216248,"moe":true,"gated":false,"native":"mxfp4"},
 "amazon/ergo-1.0:tee":{"status":"open","licence":"unclassified","licenceLabel":"amazon-ergo-open-weight-license","total":1105550933760,"active":38709216248,"moe":true,"gated":false,"native":"mxfp4"},
@@ -37,7 +37,6 @@
 "gryphe/mythomax-l2-13b":{"status":"open","licence":"unclassified","licenceLabel":"other (see the repo)","total":13015925221,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "ibm-granite/granite-4.2-8b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":8791592960,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "inclusionai/ling-3.0-flash":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":127486405600,"active":5100000000,"moe":true,"gated":false,"native":"bf16"},
-"inclusionai/ling-3.0-flash-vl":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":124848460496,"active":5500000000,"moe":true,"gated":false,"native":"bf16"},
 "inclusionai/ling-3.1-flash":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":572120680768,"active":24894533440,"moe":true,"gated":false,"native":"fp8"},
 "inclusionai/ling-3.2-air":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":127920654544,"active":5524048352,"moe":true,"gated":false,"native":"fp8"},
 "inclusionai/ling-3.2-flash":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":572572234288,"active":24930193216,"moe":true,"gated":false,"native":"fp8"},
@@ -114,7 +113,7 @@
 "qwen/qwen3.8-2.4t-a95b":{"status":"open","licence":"unclassified","licenceLabel":"qwen3.8-max","total":2446182725504,"active":95000000000,"moe":true,"gated":false,"native":"bf16"},
 "qwen/qwen3.8-27b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":27781427952,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "qwen/qwen3.8-27b:tee":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":27781427952,"active":null,"moe":false,"gated":false,"native":"bf16"},
-"qwen/qwen3.8-flash":{"status":"open","licence":"custom","licenceLabel":"qwen-community-1.0","total":179999981459,"active":6000000000,"moe":true,"gated":false,"native":"bf16"},
+"qwen/qwen3.8-flash-next":{"status":"open","licence":"custom","licenceLabel":"qwen-community-1.0","total":179999981459,"active":6000000000,"moe":true,"gated":false,"native":"bf16"},
 "qwen/qwen4-35b-a3b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":56823261843,"active":3000000000,"moe":true,"gated":false,"native":"bf16"},
 "qwen/qwen4-35b-a3b:tee":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":56823261843,"active":3000000000,"moe":true,"gated":false,"native":"bf16"},
 "radixark/daisyrose-27b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":27781427952,"active":null,"moe":false,"gated":false,"native":"bf16"},
