@@ -2189,7 +2189,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 163840,
-    "max_output_tokens": 65536,
+    "max_output_tokens": 147456,
     "modality": "text->text",
     "capabilities": {
       "tools": true,
@@ -2201,9 +2201,9 @@
       [
         "Standard",
         {
-          "input": "0.28000000",
-          "output": "0.42000000",
-          "cache_read": "0.028000000",
+          "input": "0.26000000",
+          "output": "0.38000000",
+          "cache_read": "0.13000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -2417,8 +2417,8 @@
       [
         "Standard",
         {
-          "input": "0.83669000000",
-          "output": "1.5369000000",
+          "input": "0.888188000000",
+          "output": "1.5082000000",
           "cache_read": "0.2000000",
           "cache_write": null,
           "tiers": [],
@@ -2657,9 +2657,9 @@
       [
         "Standard",
         {
-          "input": "0.15000000",
-          "output": "0.6000000",
-          "cache_read": "0.003000000",
+          "input": "0.034000000",
+          "output": "0.46000000",
+          "cache_read": "0.009000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -2670,8 +2670,8 @@
         "Batch",
         {
           "input": "0.05000000",
-          "output": "0.2000000",
-          "cache_read": "0.002000000",
+          "output": "0.15000000",
+          "cache_read": "0",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -4761,8 +4761,8 @@
       [
         "Standard",
         {
-          "input": "4.000000",
-          "output": "22.000000",
+          "input": "3.2000000",
+          "output": "17.6000000",
           "cache_read": null,
           "cache_write": null,
           "tiers": [],
@@ -5248,7 +5248,11 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": null,
+    "scores": {
+      "intelligence": 41,
+      "coding": null,
+      "agentic": null
+    },
     "rates": [
       [
         "Standard",
@@ -5821,9 +5825,9 @@
       [
         "Standard",
         {
-          "input": "0.075000000",
-          "output": "0.3000000",
-          "cache_read": "0.0075000000",
+          "input": "0.15000000",
+          "output": "0.6000000",
+          "cache_read": "0.015000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -6717,9 +6721,9 @@
       [
         "Standard",
         {
-          "input": "0.21000000",
+          "input": "0.207000000",
           "output": "8.1000000",
-          "cache_read": "0.18000000",
+          "cache_read": "0.155000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -7049,7 +7053,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 262144,
-    "max_output_tokens": 16384,
+    "max_output_tokens": 235929,
     "modality": "text->text",
     "capabilities": {
       "tools": true,
@@ -7065,9 +7069,9 @@
       [
         "Standard",
         {
-          "input": "0.5000000",
-          "output": "2.2000000",
-          "cache_read": "0.1000000",
+          "input": "0.3000000",
+          "output": "1.2000000",
+          "cache_read": "0.06000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -11514,7 +11518,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 262144,
-    "max_output_tokens": 64000,
+    "max_output_tokens": 81920,
     "modality": "text+image+video->text",
     "capabilities": {
       "tools": true,
@@ -11526,9 +11530,9 @@
       [
         "Standard",
         {
-          "input": "0.6000000",
-          "output": "3.6000000",
-          "cache_read": "0.12000000",
+          "input": "0.45000000",
+          "output": "3.000000",
+          "cache_read": "0.22000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -11820,9 +11824,9 @@
       [
         "Standard",
         {
-          "input": "0.117000000",
-          "output": "0.878000000",
-          "cache_read": "0.105000000",
+          "input": "0.12000000",
+          "output": "0.9000000",
+          "cache_read": "0.108000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -12268,46 +12272,6 @@
     "reasoning_mandatory": false
   },
   {
-    "key": "qwen/qwen3.8-flash-next",
-    "display_name": "Qwen3.8 Flash Next",
-    "vendor_key": "qwen",
-    "vendor_name": "Qwen",
-    "released": {
-      "year": 2026,
-      "month": 12
-    },
-    "knowledge_cutoff": null,
-    "context_tokens": 262144,
-    "max_output_tokens": 32768,
-    "modality": "text+image+video->text",
-    "capabilities": {
-      "tools": true,
-      "reasoning": true,
-      "structured_output": true
-    },
-    "scores": null,
-    "rates": [
-      [
-        "Standard",
-        {
-          "input": "0.15000000",
-          "output": "0.5000000",
-          "cache_read": "0.03000000",
-          "cache_write": null,
-          "tiers": [],
-          "promo": null,
-          "cache_write_1h": null
-        }
-      ]
-    ],
-    "provenance": "Aggregate",
-    "listed_on": "2026-12-15",
-    "retires_on": null,
-    "open_weights": true,
-    "hf_id": "Qwen/Qwen3.8-Flash-Next",
-    "reasoning_mandatory": false
-  },
-  {
     "key": "qwen/qwen3.8-max-0902",
     "display_name": "Qwen3.8 Max (0902)",
     "vendor_key": "qwen",
@@ -12470,9 +12434,9 @@
       [
         "Standard",
         {
-          "input": "0.024000000",
-          "output": "0.144000000",
-          "cache_read": "0.0012000000",
+          "input": "0.02000000",
+          "output": "0.15000000",
+          "cache_read": null,
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -12626,7 +12590,7 @@
     },
     "knowledge_cutoff": "2026-06-30",
     "context_tokens": 1048576,
-    "max_output_tokens": 943718,
+    "max_output_tokens": 131072,
     "modality": "text->text",
     "capabilities": {
       "tools": true,
@@ -12642,9 +12606,9 @@
       [
         "Standard",
         {
-          "input": "0.3000000",
-          "output": "1.000000",
-          "cache_read": "0.04000000",
+          "input": "0.125000000",
+          "output": "0.4000000",
+          "cache_read": "0.015000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -14903,9 +14867,9 @@
       [
         "Standard",
         {
-          "input": "0.9394000000",
-          "output": "2.9524000000",
-          "cache_read": "0.17446000000",
+          "input": "1.4000000",
+          "output": "4.4000000",
+          "cache_read": "0.26000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
