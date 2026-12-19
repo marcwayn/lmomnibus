@@ -258,7 +258,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 38,
+      "intelligence": 35,
       "coding": null,
       "agentic": null
     },
@@ -269,6 +269,18 @@
           "input": "0.78000000",
           "output": "2.34000000",
           "cache_read": "0.02574000000",
+          "cache_write": null,
+          "tiers": [],
+          "promo": null,
+          "cache_write_1h": null
+        }
+      ],
+      [
+        "Batch",
+        {
+          "input": "0.5000000",
+          "output": "1.5000000",
+          "cache_read": "0.015000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -302,7 +314,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 38,
+      "intelligence": 35,
       "coding": null,
       "agentic": null
     },
@@ -558,11 +570,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 50,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -616,7 +624,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 65,
+      "intelligence": 62,
       "coding": null,
       "agentic": null
     },
@@ -671,11 +679,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 7,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -729,7 +733,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 37,
+      "intelligence": 34,
       "coding": null,
       "agentic": null
     },
@@ -1178,11 +1182,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 44,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -1236,7 +1236,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 59,
+      "intelligence": 55,
       "coding": null,
       "agentic": null
     },
@@ -1438,7 +1438,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 55,
+      "intelligence": 52,
       "coding": null,
       "agentic": null
     },
@@ -1495,7 +1495,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 31,
+      "intelligence": 29,
       "coding": null,
       "agentic": null
     },
@@ -1989,7 +1989,7 @@
     },
     "knowledge_cutoff": "2024-07-31",
     "context_tokens": 163840,
-    "max_output_tokens": 16384,
+    "max_output_tokens": 16000,
     "modality": "text->text",
     "capabilities": {
       "tools": true,
@@ -2001,8 +2001,8 @@
       [
         "Standard",
         {
-          "input": "0.32000000",
-          "output": "0.89000000",
+          "input": "0.2574000000",
+          "output": "1.0287000000",
           "cache_read": null,
           "cache_write": null,
           "tiers": [],
@@ -2408,16 +2408,12 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 21,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
         {
-          "input": "0.888188000000",
+          "input": "0.881228000000",
           "output": "1.5082000000",
           "cache_read": "0.2000000",
           "cache_write": null,
@@ -2452,11 +2448,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 23,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -2549,7 +2541,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 32,
+      "intelligence": 31,
       "coding": null,
       "agentic": null
     },
@@ -2605,7 +2597,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 32,
+      "intelligence": 31,
       "coding": null,
       "agentic": null
     },
@@ -2649,7 +2641,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 41,
+      "intelligence": 38,
       "coding": null,
       "agentic": null
     },
@@ -2657,9 +2649,9 @@
       [
         "Standard",
         {
-          "input": "0.034000000",
-          "output": "0.5000000",
-          "cache_read": "0.011000000",
+          "input": "0.15000000",
+          "output": "0.6000000",
+          "cache_read": "0.003000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -2697,7 +2689,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 1048576,
-    "max_output_tokens": 943718,
+    "max_output_tokens": 393216,
     "modality": "text+image->text",
     "capabilities": {
       "tools": true,
@@ -2705,7 +2697,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 41,
+      "intelligence": 38,
       "coding": null,
       "agentic": null
     },
@@ -2713,9 +2705,9 @@
       [
         "Standard",
         {
-          "input": "0.6000000",
-          "output": "1.45000000",
-          "cache_read": "0.01000000",
+          "input": "0.55000000",
+          "output": "1.4000000",
+          "cache_read": "0.077000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -3271,11 +3263,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 6,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -3480,11 +3468,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 12,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -3640,11 +3624,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 31,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -3696,11 +3676,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 51,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -3708,7 +3684,7 @@
           "input": "4.000000",
           "output": "20.00000",
           "cache_read": "0.2000000",
-          "cache_write": "0.375000000",
+          "cache_write": null,
           "tiers": [],
           "promo": null,
           "cache_write_1h": null
@@ -3720,7 +3696,7 @@
           "input": "2.000000",
           "output": "10.00000",
           "cache_read": "0.1000000",
-          "cache_write": "0.375000000",
+          "cache_write": null,
           "tiers": [],
           "promo": null,
           "cache_write_1h": null
@@ -3753,7 +3729,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 60,
+      "intelligence": 55,
       "coding": null,
       "agentic": null
     },
@@ -3764,7 +3740,7 @@
           "input": "4.000000",
           "output": "20.00000",
           "cache_read": "0.2000000",
-          "cache_write": "0.375000000",
+          "cache_write": null,
           "tiers": [],
           "promo": null,
           "cache_write_1h": null
@@ -3776,7 +3752,7 @@
           "input": "2.000000",
           "output": "10.00000",
           "cache_read": "0.1000000",
-          "cache_write": "0.375000000",
+          "cache_write": null,
           "tiers": [],
           "promo": null,
           "cache_write_1h": null
@@ -3809,7 +3785,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 54,
+      "intelligence": 50,
       "coding": null,
       "agentic": null
     },
@@ -3820,7 +3796,7 @@
           "input": "1.5000000",
           "output": "7.5000000",
           "cache_read": "0.075000000",
-          "cache_write": "0.0833333333333333000000",
+          "cache_write": null,
           "tiers": [],
           "promo": null,
           "cache_write_1h": null
@@ -3832,7 +3808,7 @@
           "input": "0.75000000",
           "output": "3.75000000",
           "cache_read": "0.0375000000",
-          "cache_write": "0.0833333333333333000000",
+          "cache_write": null,
           "tiers": [],
           "promo": null,
           "cache_write_1h": null
@@ -3865,7 +3841,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 62,
+      "intelligence": 59,
       "coding": null,
       "agentic": null
     },
@@ -3876,7 +3852,7 @@
           "input": "3.000000",
           "output": "15.000000",
           "cache_read": "0.15000000",
-          "cache_write": "0.0833333333333333000000",
+          "cache_write": null,
           "tiers": [],
           "promo": null,
           "cache_write_1h": null
@@ -3888,7 +3864,7 @@
           "input": "1.5000000",
           "output": "7.5000000",
           "cache_read": "0.075000000",
-          "cache_write": "0.0833333333333333000000",
+          "cache_write": null,
           "tiers": [],
           "promo": null,
           "cache_write_1h": null
@@ -3897,6 +3873,62 @@
     ],
     "provenance": "Aggregate",
     "listed_on": "2026-11-18",
+    "retires_on": null,
+    "open_weights": false,
+    "hf_id": null,
+    "reasoning_mandatory": true
+  },
+  {
+    "key": "google/gemini-helium",
+    "display_name": "Gemini Helium",
+    "vendor_key": "google",
+    "vendor_name": "Google",
+    "released": {
+      "year": 2026,
+      "month": 12
+    },
+    "knowledge_cutoff": null,
+    "context_tokens": 1048576,
+    "max_output_tokens": 65536,
+    "modality": "text+image+file+audio+video->text",
+    "capabilities": {
+      "tools": true,
+      "reasoning": true,
+      "structured_output": true
+    },
+    "scores": {
+      "intelligence": 55,
+      "coding": null,
+      "agentic": null
+    },
+    "rates": [
+      [
+        "Standard",
+        {
+          "input": "1.5000000",
+          "output": "7.5000000",
+          "cache_read": "0.075000000",
+          "cache_write": null,
+          "tiers": [],
+          "promo": null,
+          "cache_write_1h": null
+        }
+      ],
+      [
+        "Batch",
+        {
+          "input": "0.75000000",
+          "output": "3.75000000",
+          "cache_read": "0.0375000000",
+          "cache_write": null,
+          "tiers": [],
+          "promo": null,
+          "cache_write_1h": null
+        }
+      ]
+    ],
+    "provenance": "Aggregate",
+    "listed_on": "2026-12-18",
     "retires_on": null,
     "open_weights": false,
     "hf_id": null,
@@ -4252,18 +4284,14 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 4,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
         {
-          "input": "0.032878000000",
-          "output": "0.120553000000",
-          "cache_read": "0.009225000000",
+          "input": "0.05625000000",
+          "output": "0.16875000000",
+          "cache_read": "0.028125000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -4289,25 +4317,21 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 262144,
-    "max_output_tokens": 65536,
+    "max_output_tokens": 235929,
     "modality": "text+image+video->text",
     "capabilities": {
       "tools": true,
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 4,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
         {
-          "input": "0.04000000",
-          "output": "0.146000000",
-          "cache_read": "0.0108000000",
+          "input": "0.032000000",
+          "output": "0.117000000",
+          "cache_read": "0.00864000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -4340,11 +4364,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 4,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -4376,26 +4396,22 @@
       "month": 4
     },
     "knowledge_cutoff": null,
-    "context_tokens": 131072,
-    "max_output_tokens": 65536,
+    "context_tokens": 262144,
+    "max_output_tokens": 235929,
     "modality": "text+image+video->text",
     "capabilities": {
       "tools": true,
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 4,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
         {
-          "input": "0.12000000",
-          "output": "0.37000000",
-          "cache_read": "0.0708000000",
+          "input": "0.096000000",
+          "output": "0.296000000",
+          "cache_read": "0.05664000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -4548,11 +4564,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 30,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -4592,11 +4604,7 @@
       "reasoning": true,
       "structured_output": false
     },
-    "scores": {
-      "intelligence": 23,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -4637,7 +4645,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 33,
+      "intelligence": 29,
       "coding": null,
       "agentic": null
     },
@@ -4840,11 +4848,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 11,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -4924,11 +4928,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 6,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -5248,11 +5248,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 36,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -5293,7 +5289,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 41,
+      "intelligence": 37,
       "coding": null,
       "agentic": null
     },
@@ -5319,6 +5315,46 @@
     "reasoning_mandatory": true
   },
   {
+    "key": "meta/muse-glimmer-1.5",
+    "display_name": "Muse Glimmer 1.5",
+    "vendor_key": "meta",
+    "vendor_name": "Meta",
+    "released": {
+      "year": 2026,
+      "month": 12
+    },
+    "knowledge_cutoff": "2026-02-28",
+    "context_tokens": 1048576,
+    "max_output_tokens": 943718,
+    "modality": "text+image+video->text",
+    "capabilities": {
+      "tools": false,
+      "reasoning": true,
+      "structured_output": true
+    },
+    "scores": null,
+    "rates": [
+      [
+        "Standard",
+        {
+          "input": "0.3000000",
+          "output": "1.2000000",
+          "cache_read": "0.04000000",
+          "cache_write": null,
+          "tiers": [],
+          "promo": null,
+          "cache_write_1h": null
+        }
+      ]
+    ],
+    "provenance": "Aggregate",
+    "listed_on": "2026-12-18",
+    "retires_on": null,
+    "open_weights": true,
+    "hf_id": "meta-models/Muse-Glimmer-1.5-30B",
+    "reasoning_mandatory": true
+  },
+  {
     "key": "meta/muse-glimmer-30b",
     "display_name": "Muse Glimmer 30B",
     "vendor_key": "meta",
@@ -5329,7 +5365,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 131072,
-    "max_output_tokens": 117964,
+    "max_output_tokens": 16384,
     "modality": "text+image->text",
     "capabilities": {
       "tools": true,
@@ -5345,9 +5381,9 @@
       [
         "Standard",
         {
-          "input": "0.13000000",
-          "output": "0.9000000",
-          "cache_read": "0.02000000",
+          "input": "0.3000000",
+          "output": "1.2000000",
+          "cache_read": "0.04000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -5472,11 +5508,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 37,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -5516,11 +5548,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 25,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -5561,7 +5589,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 44,
+      "intelligence": 40,
       "coding": null,
       "agentic": null
     },
@@ -5724,11 +5752,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 19,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -5780,11 +5804,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 29,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -5825,7 +5845,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 47,
+      "intelligence": 43,
       "coding": null,
       "agentic": null
     },
@@ -6053,7 +6073,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 40,
+      "intelligence": 37,
       "coding": null,
       "agentic": null
     },
@@ -6074,8 +6094,8 @@
     "provenance": "Aggregate",
     "listed_on": "2026-12-17",
     "retires_on": null,
-    "open_weights": false,
-    "hf_id": null,
+    "open_weights": true,
+    "hf_id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
     "reasoning_mandatory": true
   },
   {
@@ -6097,7 +6117,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 36,
+      "intelligence": 33,
       "coding": null,
       "agentic": null
     },
@@ -6118,8 +6138,8 @@
     "provenance": "Aggregate",
     "listed_on": "2026-12-17",
     "retires_on": null,
-    "open_weights": false,
-    "hf_id": null,
+    "open_weights": true,
+    "hf_id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "reasoning_mandatory": true
   },
   {
@@ -6193,7 +6213,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 26,
+      "intelligence": 24,
       "coding": null,
       "agentic": null
     },
@@ -6236,11 +6256,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 5,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -6372,11 +6388,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 4,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -6708,11 +6720,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 17,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -6765,7 +6773,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 47,
+      "intelligence": 43,
       "coding": null,
       "agentic": null
     },
@@ -6800,6 +6808,46 @@
     "retires_on": null,
     "open_weights": true,
     "hf_id": "moonshotai/Kimi-K3.1-Pro",
+    "reasoning_mandatory": false
+  },
+  {
+    "key": "moonshotai/kimi-k3:tee",
+    "display_name": "Kimi K3 (TEE)",
+    "vendor_key": "moonshotai",
+    "vendor_name": "Moonshot AI",
+    "released": {
+      "year": 2026,
+      "month": 7
+    },
+    "knowledge_cutoff": null,
+    "context_tokens": 1048576,
+    "max_output_tokens": 65535,
+    "modality": "text+image+video->text",
+    "capabilities": {
+      "tools": true,
+      "reasoning": true,
+      "structured_output": true
+    },
+    "scores": null,
+    "rates": [
+      [
+        "Standard",
+        {
+          "input": "1.85000000",
+          "output": "9.5000000",
+          "cache_read": "0.140045000000",
+          "cache_write": null,
+          "tiers": [],
+          "promo": null,
+          "cache_write_1h": null
+        }
+      ]
+    ],
+    "provenance": "Aggregate",
+    "listed_on": "2026-07-16",
+    "retires_on": null,
+    "open_weights": true,
+    "hf_id": "moonshotai/Kimi-K3",
     "reasoning_mandatory": false
   },
   {
@@ -6932,6 +6980,46 @@
     "retires_on": null,
     "open_weights": true,
     "hf_id": "Motif-Technologies/Motif-3",
+    "reasoning_mandatory": false
+  },
+  {
+    "key": "nex-agi/nex-ic",
+    "display_name": "Nex-IC",
+    "vendor_key": "nex-agi",
+    "vendor_name": "Nex Agi",
+    "released": {
+      "year": 2026,
+      "month": 12
+    },
+    "knowledge_cutoff": null,
+    "context_tokens": 262144,
+    "max_output_tokens": 235929,
+    "modality": "text+image->text",
+    "capabilities": {
+      "tools": true,
+      "reasoning": true,
+      "structured_output": true
+    },
+    "scores": null,
+    "rates": [
+      [
+        "Standard",
+        {
+          "input": "0.6000000",
+          "output": "2.4000000",
+          "cache_read": "0.012000000",
+          "cache_write": null,
+          "tiers": [],
+          "promo": null,
+          "cache_write_1h": null
+        }
+      ]
+    ],
+    "provenance": "Aggregate",
+    "listed_on": "2026-12-17",
+    "retires_on": null,
+    "open_weights": true,
+    "hf_id": "nex-agi/Nex-IC",
     "reasoning_mandatory": false
   },
   {
@@ -7072,11 +7160,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 12,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -7108,26 +7192,22 @@
       "month": 8
     },
     "knowledge_cutoff": null,
-    "context_tokens": 1048576,
-    "max_output_tokens": 943718,
+    "context_tokens": 262144,
+    "max_output_tokens": 65536,
     "modality": "text->text",
     "capabilities": {
       "tools": true,
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 6,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
         {
-          "input": "0.03000000",
-          "output": "0.15000000",
-          "cache_read": "0.006000000",
+          "input": "0.02000000",
+          "output": "0.096000000",
+          "cache_read": "0.01000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -7161,7 +7241,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 14,
+      "intelligence": 13,
       "coding": null,
       "agentic": null
     },
@@ -8583,11 +8663,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 24,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -8851,11 +8927,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 32,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -8987,11 +9059,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 57,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -9124,7 +9192,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 28,
+      "intelligence": 24,
       "coding": null,
       "agentic": null
     },
@@ -9259,11 +9327,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 44,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -9395,11 +9459,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 55,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -9532,7 +9592,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 51,
+      "intelligence": 47,
       "coding": null,
       "agentic": null
     },
@@ -9667,11 +9727,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 62,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -9804,7 +9860,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 57,
+      "intelligence": 54,
       "coding": null,
       "agentic": null
     },
@@ -9940,7 +9996,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 64,
+      "intelligence": 61,
       "coding": null,
       "agentic": null
     },
@@ -10129,18 +10185,14 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 4,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
         {
-          "input": "0.09000000",
-          "output": "0.36000000",
-          "cache_read": null,
+          "input": "0.037000000",
+          "output": "0.17000000",
+          "cache_read": "0.0185000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -10577,6 +10629,46 @@
     "retires_on": null,
     "open_weights": false,
     "hf_id": null,
+    "reasoning_mandatory": true
+  },
+  {
+    "key": "prime-intellect/intellect-4",
+    "display_name": "INTELLECT-4",
+    "vendor_key": "prime-intellect",
+    "vendor_name": "Prime Intellect",
+    "released": {
+      "year": 2026,
+      "month": 12
+    },
+    "knowledge_cutoff": null,
+    "context_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "modality": "text->text",
+    "capabilities": {
+      "tools": true,
+      "reasoning": true,
+      "structured_output": true
+    },
+    "scores": null,
+    "rates": [
+      [
+        "Standard",
+        {
+          "input": "0.1000000",
+          "output": "0.4000000",
+          "cache_read": "0.01000000",
+          "cache_write": null,
+          "tiers": [],
+          "promo": null,
+          "cache_write_1h": null
+        }
+      ]
+    ],
+    "provenance": "Aggregate",
+    "listed_on": "2026-12-19",
+    "retires_on": null,
+    "open_weights": true,
+    "hf_id": "PrimeIntellect/INTELLECT-4",
     "reasoning_mandatory": true
   },
   {
@@ -12150,25 +12242,21 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 1024000,
-    "max_output_tokens": 65536,
+    "max_output_tokens": 235929,
     "modality": "text+image+video->text",
     "capabilities": {
       "tools": true,
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 20,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
         {
-          "input": "0.04000000",
-          "output": "1.35000000",
-          "cache_read": "0.018000000",
+          "input": "0.06000000",
+          "output": "1.96000000",
+          "cache_read": "0.059000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -12213,11 +12301,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 20,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -12257,11 +12341,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 28,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -12301,11 +12381,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 34,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -12438,7 +12514,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 25,
+      "intelligence": 24,
       "coding": null,
       "agentic": null
     },
@@ -12446,9 +12522,21 @@
       [
         "Standard",
         {
-          "input": "0.06000000",
-          "output": "0.36000000",
-          "cache_read": "0.003000000",
+          "input": "0.02000000",
+          "output": "0.15000000",
+          "cache_read": null,
+          "cache_write": null,
+          "tiers": [],
+          "promo": null,
+          "cache_write_1h": null
+        }
+      ],
+      [
+        "Batch",
+        {
+          "input": "0.03000000",
+          "output": "0.18000000",
+          "cache_read": "0.002000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -12474,7 +12562,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 1048576,
-    "max_output_tokens": 65536,
+    "max_output_tokens": 235929,
     "modality": "text+image+video->text",
     "capabilities": {
       "tools": true,
@@ -12482,7 +12570,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 25,
+      "intelligence": 24,
       "coding": null,
       "agentic": null
     },
@@ -12490,9 +12578,9 @@
       [
         "Standard",
         {
-          "input": "0.036000000",
-          "output": "0.22000000",
-          "cache_read": "0.0018000000",
+          "input": "0.029000000",
+          "output": "0.175000000",
+          "cache_read": "0.00145000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -12526,7 +12614,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 43,
+      "intelligence": 39,
       "coding": null,
       "agentic": null
     },
@@ -12610,7 +12698,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 18,
+      "intelligence": 15,
       "coding": null,
       "agentic": null
     },
@@ -13180,7 +13268,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 1048576,
-    "max_output_tokens": 943718,
+    "max_output_tokens": 64000,
     "modality": "text+image+video->text",
     "capabilities": {
       "tools": true,
@@ -13188,7 +13276,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 40,
+      "intelligence": 36,
       "coding": null,
       "agentic": null
     },
@@ -13352,7 +13440,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 35,
+      "intelligence": 32,
       "coding": null,
       "agentic": null
     },
@@ -13396,7 +13484,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 24,
+      "intelligence": 22,
       "coding": null,
       "agentic": null
     },
@@ -13559,11 +13647,7 @@
       "reasoning": true,
       "structured_output": false
     },
-    "scores": {
-      "intelligence": 13,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -13604,7 +13688,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 20,
+      "intelligence": 19,
       "coding": null,
       "agentic": null
     },
@@ -13648,7 +13732,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 20,
+      "intelligence": 19,
       "coding": null,
       "agentic": null
     },
@@ -13692,7 +13776,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 31,
+      "intelligence": 28,
       "coding": null,
       "agentic": null
     },
@@ -13735,11 +13819,7 @@
       "reasoning": true,
       "structured_output": false
     },
-    "scores": {
-      "intelligence": 13,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -13832,7 +13912,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 24,
+      "intelligence": 23,
       "coding": null,
       "agentic": null
     },
@@ -13915,11 +13995,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 14,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -14206,11 +14282,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 31,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -14277,7 +14349,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 35,
+      "intelligence": 34,
       "coding": null,
       "agentic": null
     },
@@ -14346,11 +14418,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 27,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -14431,7 +14499,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 30,
+      "intelligence": 27,
       "coding": null,
       "agentic": null
     },
@@ -14497,46 +14565,6 @@
     "reasoning_mandatory": false
   },
   {
-    "key": "z-ai/glm-4.5",
-    "display_name": "GLM 4.5",
-    "vendor_key": "z-ai",
-    "vendor_name": "Z.ai",
-    "released": {
-      "year": 2025,
-      "month": 7
-    },
-    "knowledge_cutoff": "2024-12-31",
-    "context_tokens": 131072,
-    "max_output_tokens": 98304,
-    "modality": "text->text",
-    "capabilities": {
-      "tools": true,
-      "reasoning": true,
-      "structured_output": true
-    },
-    "scores": null,
-    "rates": [
-      [
-        "Standard",
-        {
-          "input": "0.6000000",
-          "output": "2.2000000",
-          "cache_read": "0.11000000",
-          "cache_write": null,
-          "tiers": [],
-          "promo": null,
-          "cache_write_1h": null
-        }
-      ]
-    ],
-    "provenance": "Aggregate",
-    "listed_on": "2025-07-25",
-    "retires_on": "2026-12-31",
-    "open_weights": true,
-    "hf_id": "zai-org/GLM-4.5",
-    "reasoning_mandatory": false
-  },
-  {
     "key": "z-ai/glm-4.5-air",
     "display_name": "GLM 4.5 Air",
     "vendor_key": "z-ai",
@@ -14574,46 +14602,6 @@
     "retires_on": null,
     "open_weights": true,
     "hf_id": "zai-org/GLM-4.5-Air",
-    "reasoning_mandatory": false
-  },
-  {
-    "key": "z-ai/glm-4.5v",
-    "display_name": "GLM 4.5V",
-    "vendor_key": "z-ai",
-    "vendor_name": "Z.ai",
-    "released": {
-      "year": 2025,
-      "month": 8
-    },
-    "knowledge_cutoff": "2024-12-31",
-    "context_tokens": 65536,
-    "max_output_tokens": 16384,
-    "modality": "text+image->text",
-    "capabilities": {
-      "tools": true,
-      "reasoning": true,
-      "structured_output": true
-    },
-    "scores": null,
-    "rates": [
-      [
-        "Standard",
-        {
-          "input": "0.6000000",
-          "output": "1.8000000",
-          "cache_read": "0.11000000",
-          "cache_write": null,
-          "tiers": [],
-          "promo": null,
-          "cache_write_1h": null
-        }
-      ]
-    ],
-    "provenance": "Aggregate",
-    "listed_on": "2025-08-11",
-    "retires_on": "2026-12-31",
-    "open_weights": true,
-    "hf_id": "zai-org/GLM-4.5V",
     "reasoning_mandatory": false
   },
   {
@@ -14719,9 +14707,9 @@
       [
         "Standard",
         {
-          "input": "0.6000000",
-          "output": "2.2000000",
-          "cache_read": "0.11000000",
+          "input": "0.4000000",
+          "output": "1.75000000",
+          "cache_read": "0.08000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -14731,7 +14719,7 @@
     ],
     "provenance": "Aggregate",
     "listed_on": "2025-12-22",
-    "retires_on": "2026-12-31",
+    "retires_on": null,
     "open_weights": true,
     "hf_id": "zai-org/GLM-4.7",
     "reasoning_mandatory": false
@@ -14787,7 +14775,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 204800,
-    "max_output_tokens": 131072,
+    "max_output_tokens": 128000,
     "modality": "text->text",
     "capabilities": {
       "tools": true,
@@ -14799,9 +14787,9 @@
       [
         "Standard",
         {
-          "input": "1.000000",
-          "output": "3.2000000",
-          "cache_read": "0.2000000",
+          "input": "0.6000000",
+          "output": "1.92000000",
+          "cache_read": "0.12000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -14817,46 +14805,6 @@
     "reasoning_mandatory": false
   },
   {
-    "key": "z-ai/glm-5-turbo",
-    "display_name": "GLM 5 Turbo",
-    "vendor_key": "z-ai",
-    "vendor_name": "Z.ai",
-    "released": {
-      "year": 2026,
-      "month": 3
-    },
-    "knowledge_cutoff": null,
-    "context_tokens": 202752,
-    "max_output_tokens": 131072,
-    "modality": "text->text",
-    "capabilities": {
-      "tools": true,
-      "reasoning": true,
-      "structured_output": true
-    },
-    "scores": null,
-    "rates": [
-      [
-        "Standard",
-        {
-          "input": "1.2000000",
-          "output": "4.000000",
-          "cache_read": "0.24000000",
-          "cache_write": null,
-          "tiers": [],
-          "promo": null,
-          "cache_write_1h": null
-        }
-      ]
-    ],
-    "provenance": "Aggregate",
-    "listed_on": "2026-03-15",
-    "retires_on": null,
-    "open_weights": false,
-    "hf_id": null,
-    "reasoning_mandatory": false
-  },
-  {
     "key": "z-ai/glm-5.1",
     "display_name": "GLM 5.1",
     "vendor_key": "z-ai",
@@ -14867,7 +14815,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 204800,
-    "max_output_tokens": 131072,
+    "max_output_tokens": 65535,
     "modality": "text->text",
     "capabilities": {
       "tools": true,
@@ -14879,9 +14827,9 @@
       [
         "Standard",
         {
-          "input": "1.4000000",
-          "output": "4.4000000",
-          "cache_read": "0.26000000",
+          "input": "0.94000000",
+          "output": "2.95000000",
+          "cache_read": "0.17014000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -14994,11 +14942,7 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": {
-      "intelligence": 32,
-      "coding": null,
-      "agentic": null
-    },
+    "scores": null,
     "rates": [
       [
         "Standard",
@@ -15051,7 +14995,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 28,
+      "intelligence": 26,
       "coding": null,
       "agentic": null
     },
@@ -15107,7 +15051,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 28,
+      "intelligence": 26,
       "coding": null,
       "agentic": null
     },
@@ -15271,7 +15215,7 @@
       "structured_output": true
     },
     "scores": {
-      "intelligence": 42,
+      "intelligence": 37,
       "coding": null,
       "agentic": null
     },
