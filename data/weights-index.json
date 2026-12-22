@@ -1,4 +1,4 @@
-{"asOf":"2026-12-21","models":{
+{"asOf":"2026-12-22","models":{
 "aion-labs/aion-rp-llama-3.1-8b":{"status":"open","licence":"custom","licenceLabel":"Llama 3.1 licence","total":8030261248,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "amazon/ergo-1.0":{"status":"open","licence":"unclassified","licenceLabel":"amazon-ergo-open-weight-license","total":1105550933760,"active":38709216248,"moe":true,"gated":false,"native":"mxfp4"},
 "amazon/ergo-1.0:tee":{"status":"open","licence":"unclassified","licenceLabel":"amazon-ergo-open-weight-license","total":1105550933760,"active":38709216248,"moe":true,"gated":false,"native":"mxfp4"},
@@ -77,6 +77,7 @@
 "moonshotai/kimi-k2.7-code":{"status":"open","licence":"custom","licenceLabel":"modified MIT","total":1026879376368,"active":32861500928,"moe":true,"gated":false,"native":"int4"},
 "moonshotai/kimi-k3":{"status":"open","licence":"unclassified","licenceLabel":"kimi-k3","total":2779931837184,"active":105364019968,"moe":true,"gated":false,"native":"mxfp4"},
 "moonshotai/kimi-k3.1-pro":{"status":"open","licence":"unclassified","licenceLabel":"kimi-k3.1-pro","total":2780110363392,"active":105542546176,"moe":true,"gated":false,"native":"mxfp4"},
+"moonshotai/kimi-k3.1-pro:tee":{"status":"open","licence":"unclassified","licenceLabel":"kimi-k3.1-pro","total":2780110363392,"active":105542546176,"moe":true,"gated":false,"native":"mxfp4"},
 "moonshotai/kimi-k3:tee":{"status":"open","licence":"unclassified","licenceLabel":"kimi-k3","total":2779931837184,"active":105364019968,"moe":true,"gated":false,"native":"mxfp4"},
 "motif-technologies/motif-3":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":314841775750,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "nex-agi/nex-ic":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":748979953264,"active":16551273584,"moe":true,"gated":false,"native":"fp8"},
