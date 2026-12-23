@@ -1,4 +1,4 @@
-{"asOf":"2026-12-22","models":{
+{"asOf":"2026-12-23","models":{
 "aion-labs/aion-rp-llama-3.1-8b":{"status":"open","licence":"custom","licenceLabel":"Llama 3.1 licence","total":8030261248,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "amazon/ergo-1.0":{"status":"open","licence":"unclassified","licenceLabel":"amazon-ergo-open-weight-license","total":1105550933760,"active":38709216248,"moe":true,"gated":false,"native":"mxfp4"},
 "amazon/ergo-1.0:tee":{"status":"open","licence":"unclassified","licenceLabel":"amazon-ergo-open-weight-license","total":1105550933760,"active":38709216248,"moe":true,"gated":false,"native":"mxfp4"},
@@ -37,7 +37,6 @@
 "google/gemma-4-31b-it:tee":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":31273088876,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "gryphe/mythomax-l2-13b":{"status":"open","licence":"unclassified","licenceLabel":"other (see the repo)","total":13015925221,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "ibm-granite/granite-4.2-8b":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":8791592960,"active":null,"moe":false,"gated":false,"native":"bf16"},
-"inclusionai/ling-3.0-flash":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":127486405600,"active":5100000000,"moe":true,"gated":false,"native":"bf16"},
 "inclusionai/ling-3.1-flash":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":572120680768,"active":24894533440,"moe":true,"gated":false,"native":"fp8"},
 "inclusionai/ling-3.2-air":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":127920654544,"active":5524048352,"moe":true,"gated":false,"native":"fp8"},
 "inclusionai/ling-3.2-flash":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":572572234288,"active":24930193216,"moe":true,"gated":false,"native":"fp8"},
@@ -81,8 +80,6 @@
 "moonshotai/kimi-k3:tee":{"status":"open","licence":"unclassified","licenceLabel":"kimi-k3","total":2779931837184,"active":105364019968,"moe":true,"gated":false,"native":"mxfp4"},
 "motif-technologies/motif-3":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":314841775750,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "nex-agi/nex-ic":{"status":"open","licence":"permissive","licenceLabel":"MIT","total":748979953264,"active":16551273584,"moe":true,"gated":false,"native":"fp8"},
-"nousresearch/hermes-4-405b":{"status":"open","licence":"custom","licenceLabel":"Llama 3 licence","total":405853388800,"active":null,"moe":false,"gated":false,"native":"bf16"},
-"nvidia/nemotron-3-nano-30b-a3b":{"status":"open","licence":"custom","licenceLabel":"nvidia-nemotron-open-model-license","total":31577937344,"active":3500000000,"moe":true,"gated":false,"native":"bf16"},
 "nvidia/nemotron-3-super-120b-a12b":{"status":"open","licence":"custom","licenceLabel":"nvidia-nemotron-open-model-license","total":123611012096,"active":12000000000,"moe":true,"gated":false,"native":"fp8"},
 "nvidia/nemotron-3-ultra-550b-a55b":{"status":"open","licence":"permissive","licenceLabel":"openmdw-1.1","total":560524578816,"active":55000000000,"moe":true,"gated":false,"native":"bf16"},
 "nvidia/nemotron-3.5-lightning":{"status":"open","licence":"permissive","licenceLabel":"openmdw-1.1","total":31577937344,"active":3000000000,"moe":true,"gated":false,"native":"bf16"},
