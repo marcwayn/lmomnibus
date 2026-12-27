@@ -322,9 +322,9 @@
       [
         "Standard",
         {
-          "input": "0.85000000",
-          "output": "2.65000000",
-          "cache_read": "0.028475000000",
+          "input": "1.6000000",
+          "output": "5.05000000",
+          "cache_read": "0.0544000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -2371,6 +2371,46 @@
     "reasoning_mandatory": false
   },
   {
+    "key": "deepseek/deepseek-v3.2:tee",
+    "display_name": "DeepSeek V3.2 (TEE)",
+    "vendor_key": "deepseek",
+    "vendor_name": "DeepSeek",
+    "released": {
+      "year": 2025,
+      "month": 12
+    },
+    "knowledge_cutoff": null,
+    "context_tokens": 163840,
+    "max_output_tokens": 65536,
+    "modality": "text->text",
+    "capabilities": {
+      "tools": true,
+      "reasoning": true,
+      "structured_output": true
+    },
+    "scores": null,
+    "rates": [
+      [
+        "Standard",
+        {
+          "input": "1.42000000",
+          "output": "4.7000000",
+          "cache_read": "0.2982000000",
+          "cache_write": null,
+          "tiers": [],
+          "promo": null,
+          "cache_write_1h": null
+        }
+      ]
+    ],
+    "provenance": "Aggregate",
+    "listed_on": "2025-12-01",
+    "retires_on": null,
+    "open_weights": true,
+    "hf_id": "deepseek-ai/DeepSeek-V3.2",
+    "reasoning_mandatory": false
+  },
+  {
     "key": "deepseek/deepseek-v4-flash",
     "display_name": "DeepSeek V4 Flash 0423",
     "vendor_key": "deepseek",
@@ -2661,9 +2701,9 @@
       [
         "Standard",
         {
-          "input": "0.045000000",
-          "output": "0.25000000",
-          "cache_read": "0.0025000000",
+          "input": "0.04000000",
+          "output": "0.3000000",
+          "cache_read": "0.0111000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -2701,7 +2741,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 1048576,
-    "max_output_tokens": 65536,
+    "max_output_tokens": 943718,
     "modality": "text+image->text",
     "capabilities": {
       "tools": true,
@@ -2717,9 +2757,9 @@
       [
         "Standard",
         {
-          "input": "0.21000000",
-          "output": "1.1000000",
-          "cache_read": "0.0021000000",
+          "input": "0.3000000",
+          "output": "1.2000000",
+          "cache_read": "0.006000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -2773,8 +2813,8 @@
       [
         "Batch",
         {
-          "input": "0.026000000",
-          "output": "0.151000000",
+          "input": "0.02000000",
+          "output": "0.115000000",
           "cache_read": "0.001000000",
           "cache_write": null,
           "tiers": [],
@@ -4321,7 +4361,7 @@
     },
     "knowledge_cutoff": "2024-08-31",
     "context_tokens": 131072,
-    "max_output_tokens": 16384,
+    "max_output_tokens": 117964,
     "modality": "text+image->text",
     "capabilities": {
       "tools": true,
@@ -4334,8 +4374,8 @@
         "Standard",
         {
           "input": "0.08000000",
-          "output": "0.16000000",
-          "cache_read": null,
+          "output": "0.45000000",
+          "cache_read": "0.04000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -4521,7 +4561,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 262144,
-    "max_output_tokens": 235929,
+    "max_output_tokens": 65536,
     "modality": "text+image+video->text",
     "capabilities": {
       "tools": true,
@@ -4533,9 +4573,9 @@
       [
         "Standard",
         {
-          "input": "0.096000000",
-          "output": "0.296000000",
-          "cache_read": "0.05664000000",
+          "input": "0.095000000",
+          "output": "0.29000000",
+          "cache_read": "0.05605000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -5409,7 +5449,51 @@
     },
     "knowledge_cutoff": "2026-02-28",
     "context_tokens": 1048576,
-    "max_output_tokens": 943718,
+    "max_output_tokens": 65536,
+    "modality": "text+image+video->text",
+    "capabilities": {
+      "tools": true,
+      "reasoning": true,
+      "structured_output": true
+    },
+    "scores": {
+      "intelligence": 31,
+      "coding": null,
+      "agentic": null
+    },
+    "rates": [
+      [
+        "Standard",
+        {
+          "input": "0.29000000",
+          "output": "1.2000000",
+          "cache_read": "0.039000000",
+          "cache_write": null,
+          "tiers": [],
+          "promo": null,
+          "cache_write_1h": null
+        }
+      ]
+    ],
+    "provenance": "Aggregate",
+    "listed_on": "2026-12-18",
+    "retires_on": null,
+    "open_weights": true,
+    "hf_id": "meta-models/Muse-Glimmer-1.5-30B",
+    "reasoning_mandatory": true
+  },
+  {
+    "key": "meta/muse-glimmer-1.5:tee",
+    "display_name": "Muse Glimmer 1.5 (TEE)",
+    "vendor_key": "meta",
+    "vendor_name": "Meta",
+    "released": {
+      "year": 2026,
+      "month": 12
+    },
+    "knowledge_cutoff": "2026-02-28",
+    "context_tokens": 1048576,
+    "max_output_tokens": 65536,
     "modality": "text+image+video->text",
     "capabilities": {
       "tools": true,
@@ -5427,7 +5511,7 @@
         {
           "input": "0.3000000",
           "output": "1.2000000",
-          "cache_read": "0.04000000",
+          "cache_read": "0.039000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -5629,7 +5713,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 1048576,
-    "max_output_tokens": 262144,
+    "max_output_tokens": 943718,
     "modality": "text+image+file+audio+video->text",
     "capabilities": {
       "tools": true,
@@ -6255,7 +6339,7 @@
         {
           "input": "0.5000000",
           "output": "1.5000000",
-          "cache_read": "0.05000000",
+          "cache_read": null,
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -6404,6 +6488,46 @@
           "input": "0.029000000",
           "output": "0.03000000",
           "cache_read": null,
+          "cache_write": null,
+          "tiers": [],
+          "promo": null,
+          "cache_write_1h": null
+        }
+      ]
+    ],
+    "provenance": "Aggregate",
+    "listed_on": "2024-07-19",
+    "retires_on": null,
+    "open_weights": true,
+    "hf_id": "mistralai/Mistral-Nemo-Instruct-2407",
+    "reasoning_mandatory": false
+  },
+  {
+    "key": "mistralai/mistral-nemo:tee",
+    "display_name": "Mistral Nemo (TEE)",
+    "vendor_key": "mistralai",
+    "vendor_name": "Mistral AI",
+    "released": {
+      "year": 2024,
+      "month": 7
+    },
+    "knowledge_cutoff": "2024-04-30",
+    "context_tokens": 131072,
+    "max_output_tokens": 65536,
+    "modality": "text->text",
+    "capabilities": {
+      "tools": true,
+      "reasoning": false,
+      "structured_output": true
+    },
+    "scores": null,
+    "rates": [
+      [
+        "Standard",
+        {
+          "input": "0.03000000",
+          "output": "0.03000000",
+          "cache_read": "0.015000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -6909,7 +7033,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 1048576,
-    "max_output_tokens": 943718,
+    "max_output_tokens": 65535,
     "modality": "text+image+video->text",
     "capabilities": {
       "tools": true,
@@ -6925,9 +7049,9 @@
       [
         "Standard",
         {
-          "input": "4.000000",
-          "output": "20.00000",
-          "cache_read": "0.4000000",
+          "input": "2.7000000",
+          "output": "13.5000000",
+          "cache_read": "0.27000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -6985,46 +7109,6 @@
     "open_weights": false,
     "hf_id": null,
     "reasoning_mandatory": true
-  },
-  {
-    "key": "moonshotai/kimi-k3:tee",
-    "display_name": "Kimi K3 (TEE)",
-    "vendor_key": "moonshotai",
-    "vendor_name": "Moonshot AI",
-    "released": {
-      "year": 2026,
-      "month": 7
-    },
-    "knowledge_cutoff": null,
-    "context_tokens": 1048576,
-    "max_output_tokens": 65535,
-    "modality": "text+image+video->text",
-    "capabilities": {
-      "tools": true,
-      "reasoning": true,
-      "structured_output": true
-    },
-    "scores": null,
-    "rates": [
-      [
-        "Standard",
-        {
-          "input": "2.3000000",
-          "output": "12.000000",
-          "cache_read": "0.17411000000",
-          "cache_write": null,
-          "tiers": [],
-          "promo": null,
-          "cache_write_1h": null
-        }
-      ]
-    ],
-    "provenance": "Aggregate",
-    "listed_on": "2026-07-16",
-    "retires_on": null,
-    "open_weights": true,
-    "hf_id": "moonshotai/Kimi-K3",
-    "reasoning_mandatory": false
   },
   {
     "key": "morph/morph-v3",
@@ -10363,6 +10447,46 @@
     "reasoning_mandatory": true
   },
   {
+    "key": "openai/gpt-oss-120b:tee",
+    "display_name": "gpt-oss-120b (TEE)",
+    "vendor_key": "openai",
+    "vendor_name": "OpenAI",
+    "released": {
+      "year": 2025,
+      "month": 8
+    },
+    "knowledge_cutoff": "2024-06-30",
+    "context_tokens": 131072,
+    "max_output_tokens": 65536,
+    "modality": "text->text",
+    "capabilities": {
+      "tools": true,
+      "reasoning": true,
+      "structured_output": true
+    },
+    "scores": null,
+    "rates": [
+      [
+        "Standard",
+        {
+          "input": "0.12000000",
+          "output": "0.5000000",
+          "cache_read": "0.042000000",
+          "cache_write": null,
+          "tiers": [],
+          "promo": null,
+          "cache_write_1h": null
+        }
+      ]
+    ],
+    "provenance": "Aggregate",
+    "listed_on": "2025-08-05",
+    "retires_on": null,
+    "open_weights": true,
+    "hf_id": "openai/gpt-oss-120b",
+    "reasoning_mandatory": true
+  },
+  {
     "key": "openai/gpt-oss-20b",
     "display_name": "gpt-oss-20b",
     "vendor_key": "openai",
@@ -11204,9 +11328,49 @@
       [
         "Standard",
         {
-          "input": "0.1000000",
+          "input": "0.09000000",
           "output": "0.3000000",
-          "cache_read": "0.1000000",
+          "cache_read": null,
+          "cache_write": null,
+          "tiers": [],
+          "promo": null,
+          "cache_write_1h": null
+        }
+      ]
+    ],
+    "provenance": "Aggregate",
+    "listed_on": "2025-07-29",
+    "retires_on": null,
+    "open_weights": true,
+    "hf_id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "reasoning_mandatory": false
+  },
+  {
+    "key": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+    "display_name": "Qwen3 30B A3B Instruct 2507 (TEE)",
+    "vendor_key": "qwen",
+    "vendor_name": "Qwen",
+    "released": {
+      "year": 2025,
+      "month": 7
+    },
+    "knowledge_cutoff": "2025-06-30",
+    "context_tokens": 262144,
+    "max_output_tokens": 65536,
+    "modality": "text->text",
+    "capabilities": {
+      "tools": true,
+      "reasoning": false,
+      "structured_output": true
+    },
+    "scores": null,
+    "rates": [
+      [
+        "Standard",
+        {
+          "input": "0.1000000",
+          "output": "0.32000000",
+          "cache_read": "0.05000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -11435,6 +11599,46 @@
     "reasoning_mandatory": false
   },
   {
+    "key": "qwen/qwen3-coder-next:tee",
+    "display_name": "Qwen3 Coder Next (TEE)",
+    "vendor_key": "qwen",
+    "vendor_name": "Qwen",
+    "released": {
+      "year": 2026,
+      "month": 2
+    },
+    "knowledge_cutoff": null,
+    "context_tokens": 262144,
+    "max_output_tokens": 65536,
+    "modality": "text->text",
+    "capabilities": {
+      "tools": true,
+      "reasoning": false,
+      "structured_output": true
+    },
+    "scores": null,
+    "rates": [
+      [
+        "Standard",
+        {
+          "input": "0.11000000",
+          "output": "0.8000000",
+          "cache_read": "0.0495000000",
+          "cache_write": null,
+          "tiers": [],
+          "promo": null,
+          "cache_write_1h": null
+        }
+      ]
+    ],
+    "provenance": "Aggregate",
+    "listed_on": "2026-02-04",
+    "retires_on": null,
+    "open_weights": true,
+    "hf_id": "Qwen/Qwen3-Coder-Next",
+    "reasoning_mandatory": false
+  },
+  {
     "key": "qwen/qwen3-next-80b-a3b-instruct",
     "display_name": "Qwen3 Next 80B A3B Instruct",
     "vendor_key": "qwen",
@@ -11540,6 +11744,46 @@
           "input": "0.15000000",
           "output": "0.6000000",
           "cache_read": null,
+          "cache_write": null,
+          "tiers": [],
+          "promo": null,
+          "cache_write_1h": null
+        }
+      ]
+    ],
+    "provenance": "Aggregate",
+    "listed_on": "2025-10-06",
+    "retires_on": null,
+    "open_weights": true,
+    "hf_id": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+    "reasoning_mandatory": false
+  },
+  {
+    "key": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+    "display_name": "Qwen3 VL 30B A3B Instruct (TEE)",
+    "vendor_key": "qwen",
+    "vendor_name": "Qwen",
+    "released": {
+      "year": 2025,
+      "month": 10
+    },
+    "knowledge_cutoff": "2025-03-31",
+    "context_tokens": 262144,
+    "max_output_tokens": 16384,
+    "modality": "text+image->text",
+    "capabilities": {
+      "tools": true,
+      "reasoning": false,
+      "structured_output": true
+    },
+    "scores": null,
+    "rates": [
+      [
+        "Standard",
+        {
+          "input": "0.17000000",
+          "output": "0.65000000",
+          "cache_read": "0.085000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -12397,9 +12641,9 @@
       [
         "Standard",
         {
-          "input": "0.06000000",
-          "output": "1.96000000",
-          "cache_read": "0.059000000",
+          "input": "0.04000000",
+          "output": "2.3000000",
+          "cache_read": "0.02000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -13799,9 +14043,9 @@
       [
         "Standard",
         {
-          "input": "0.15000000",
-          "output": "0.6000000",
-          "cache_read": "0.015000000",
+          "input": "0.6000000",
+          "output": "2.4000000",
+          "cache_read": "0.06000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -15154,7 +15398,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 204800,
-    "max_output_tokens": 128000,
+    "max_output_tokens": 65535,
     "modality": "text->text",
     "capabilities": {
       "tools": true,
@@ -15166,9 +15410,9 @@
       [
         "Standard",
         {
-          "input": "0.966000000",
-          "output": "3.036000000",
-          "cache_read": "0.1794000000",
+          "input": "1.95000000",
+          "output": "6.2000000",
+          "cache_read": "0.312000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -15206,9 +15450,9 @@
       [
         "Standard",
         {
-          "input": "1.25000000",
-          "output": "4.000000",
-          "cache_read": "0.2000000",
+          "input": "1.95000000",
+          "output": "6.2000000",
+          "cache_read": "0.312000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
