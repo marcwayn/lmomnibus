@@ -1857,8 +1857,8 @@
       [
         "Standard",
         {
-          "input": "0.2000000",
-          "output": "0.9000000",
+          "input": "0.1000000",
+          "output": "0.45000000",
           "cache_read": null,
           "cache_write": null,
           "tiers": [],
@@ -2628,7 +2628,11 @@
       "reasoning": true,
       "structured_output": true
     },
-    "scores": null,
+    "scores": {
+      "intelligence": 25,
+      "coding": null,
+      "agentic": null
+    },
     "rates": [
       [
         "Standard",
@@ -2773,7 +2777,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 1048576,
-    "max_output_tokens": 943718,
+    "max_output_tokens": 393216,
     "modality": "text+image->text",
     "capabilities": {
       "tools": true,
@@ -2789,9 +2793,9 @@
       [
         "Standard",
         {
-          "input": "0.02000000",
-          "output": "0.1000000",
-          "cache_read": "0.018000000",
+          "input": "0.015000000",
+          "output": "0.06000000",
+          "cache_read": "0.0003000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -2801,9 +2805,9 @@
       [
         "Batch",
         {
-          "input": "0.024000000",
-          "output": "0.143000000",
-          "cache_read": "0.001000000",
+          "input": "0.038000000",
+          "output": "0.135000000",
+          "cache_read": "0.002000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -4354,9 +4358,9 @@
       [
         "Standard",
         {
-          "input": "0.06000000",
-          "output": "0.1000000",
-          "cache_read": "0.03000000",
+          "input": "0.083000000",
+          "output": "0.139000000",
+          "cache_read": "0.042000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -10535,7 +10539,7 @@
     "capabilities": {
       "tools": false,
       "reasoning": false,
-      "structured_output": false
+      "structured_output": true
     },
     "scores": null,
     "rates": [
@@ -10575,7 +10579,7 @@
     "capabilities": {
       "tools": false,
       "reasoning": true,
-      "structured_output": false
+      "structured_output": true
     },
     "scores": null,
     "rates": [
@@ -10695,7 +10699,7 @@
     "capabilities": {
       "tools": false,
       "reasoning": true,
-      "structured_output": false
+      "structured_output": true
     },
     "scores": null,
     "rates": [
@@ -11057,7 +11061,7 @@
     },
     "knowledge_cutoff": "2025-06-30",
     "context_tokens": 262144,
-    "max_output_tokens": 235929,
+    "max_output_tokens": 16384,
     "modality": "text->text",
     "capabilities": {
       "tools": true,
@@ -11069,9 +11073,9 @@
       [
         "Standard",
         {
-          "input": "0.14000000",
-          "output": "0.8000000",
-          "cache_read": "0.05000000",
+          "input": "0.09000000",
+          "output": "0.55000000",
+          "cache_read": null,
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -11309,8 +11313,8 @@
       [
         "Standard",
         {
-          "input": "0.15000000",
-          "output": "0.6000000",
+          "input": "0.07000000",
+          "output": "0.28000000",
           "cache_read": null,
           "cache_write": null,
           "tiers": [],
@@ -13516,7 +13520,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 1048576,
-    "max_output_tokens": 64000,
+    "max_output_tokens": 943718,
     "modality": "text+image+video->text",
     "capabilities": {
       "tools": true,
@@ -14140,7 +14144,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 1048576,
-    "max_output_tokens": 943718,
+    "max_output_tokens": 40960,
     "modality": "text+image->text",
     "capabilities": {
       "tools": true,
@@ -14156,9 +14160,9 @@
       [
         "Standard",
         {
-          "input": "0.15000000",
-          "output": "0.5000000",
-          "cache_read": "0.03000000",
+          "input": "0.19000000",
+          "output": "1.5000000",
+          "cache_read": null,
           "cache_write": null,
           "tiers": [],
           "promo": null,
