@@ -278,8 +278,8 @@
       [
         "Batch",
         {
-          "input": "0.5000000",
-          "output": "1.337000000",
+          "input": "0.496000000",
+          "output": "1.451000000",
           "cache_read": "0.015000000",
           "cache_write": null,
           "tiers": [],
@@ -1353,7 +1353,7 @@
     ],
     "provenance": "Aggregate",
     "listed_on": "2025-09-29",
-    "retires_on": null,
+    "retires_on": "2027-03-30",
     "open_weights": false,
     "hf_id": null,
     "reasoning_mandatory": false
@@ -2553,9 +2553,9 @@
       [
         "Standard",
         {
-          "input": "0.89000000",
-          "output": "1.5069000000",
-          "cache_read": "0.2000000",
+          "input": "0.9000000",
+          "output": "1.7000000",
+          "cache_read": "0.08000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -2793,9 +2793,9 @@
       [
         "Standard",
         {
-          "input": "0.015000000",
-          "output": "0.06000000",
-          "cache_read": "0.0003000000",
+          "input": "0.15000000",
+          "output": "0.6000000",
+          "cache_read": "0.003000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -2805,9 +2805,9 @@
       [
         "Batch",
         {
-          "input": "0.038000000",
-          "output": "0.135000000",
-          "cache_read": "0.002000000",
+          "input": "0.05000000",
+          "output": "0.15000000",
+          "cache_read": "0",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -4278,9 +4278,9 @@
       [
         "Standard",
         {
-          "input": "0.075000000",
-          "output": "0.225000000",
-          "cache_read": "0.0375000000",
+          "input": "0.0455000000",
+          "output": "0.221000000",
+          "cache_read": "0.02275000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -4358,9 +4358,9 @@
       [
         "Standard",
         {
-          "input": "0.083000000",
-          "output": "0.139000000",
-          "cache_read": "0.042000000",
+          "input": "0.061000000",
+          "output": "0.103000000",
+          "cache_read": "0.031000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -11141,7 +11141,7 @@
     },
     "knowledge_cutoff": "2025-06-30",
     "context_tokens": 262144,
-    "max_output_tokens": 235929,
+    "max_output_tokens": 65536,
     "modality": "text->text",
     "capabilities": {
       "tools": true,
@@ -11153,9 +11153,9 @@
       [
         "Standard",
         {
-          "input": "0.09000000",
-          "output": "0.3000000",
-          "cache_read": null,
+          "input": "0.1000000",
+          "output": "0.32000000",
+          "cache_read": "0.05000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -12734,9 +12734,9 @@
       [
         "Standard",
         {
-          "input": "0.02000000",
-          "output": "0.15000000",
-          "cache_read": null,
+          "input": "0.06000000",
+          "output": "0.36000000",
+          "cache_read": "0.003000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -13772,7 +13772,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 1048576,
-    "max_output_tokens": 471859,
+    "max_output_tokens": 943718,
     "modality": "text+image->text",
     "capabilities": {
       "tools": true,
@@ -13788,9 +13788,9 @@
       [
         "Standard",
         {
-          "input": "0.035000000",
-          "output": "0.1405000000",
-          "cache_read": "0.0015000000",
+          "input": "0.05000000",
+          "output": "0.2000000",
+          "cache_read": "0.003000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -15315,9 +15315,9 @@
       [
         "Standard",
         {
-          "input": "0.62000000",
-          "output": "2.42000000",
-          "cache_read": "0.14000000",
+          "input": "0.065000000",
+          "output": "5.2000000",
+          "cache_read": "0.055000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -15355,9 +15355,9 @@
       [
         "Standard",
         {
-          "input": "0.45000000",
-          "output": "2.000000",
-          "cache_read": "0",
+          "input": "0.0774000000",
+          "output": "1.554000000",
+          "cache_read": "0.0765000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
