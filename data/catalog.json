@@ -278,8 +278,8 @@
       [
         "Batch",
         {
-          "input": "0.496000000",
-          "output": "1.451000000",
+          "input": "0.468000000",
+          "output": "1.403000000",
           "cache_read": "0.015000000",
           "cache_write": null,
           "tiers": [],
@@ -2541,7 +2541,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 1048576,
-    "max_output_tokens": 393216,
+    "max_output_tokens": 943718,
     "modality": "text->text",
     "capabilities": {
       "tools": true,
@@ -2553,9 +2553,9 @@
       [
         "Standard",
         {
-          "input": "0.9000000",
-          "output": "1.7000000",
-          "cache_read": "0.08000000",
+          "input": "1.3000000",
+          "output": "2.6000000",
+          "cache_read": "0.1000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -2637,9 +2637,9 @@
       [
         "Standard",
         {
-          "input": "0.05000000",
-          "output": "0.24000000",
-          "cache_read": "0.018000000",
+          "input": "0.13000000",
+          "output": "0.59000000",
+          "cache_read": "0.002000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -4226,7 +4226,7 @@
     },
     "knowledge_cutoff": "2024-08-31",
     "context_tokens": 131072,
-    "max_output_tokens": 16384,
+    "max_output_tokens": 117964,
     "modality": "text+image->text",
     "capabilities": {
       "tools": false,
@@ -4238,9 +4238,9 @@
       [
         "Standard",
         {
-          "input": "0.05000000",
-          "output": "0.1000000",
-          "cache_read": null,
+          "input": "0.04000000",
+          "output": "0.05000000",
+          "cache_read": "0.02000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -4358,9 +4358,9 @@
       [
         "Standard",
         {
-          "input": "0.061000000",
-          "output": "0.103000000",
-          "cache_read": "0.031000000",
+          "input": "0.059000000",
+          "output": "0.098000000",
+          "cache_read": "0.029000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -5612,46 +5612,6 @@
     "reasoning_mandatory": true
   },
   {
-    "key": "microsoft/phi-4",
-    "display_name": "Phi 4",
-    "vendor_key": "microsoft",
-    "vendor_name": "Microsoft",
-    "released": {
-      "year": 2025,
-      "month": 1
-    },
-    "knowledge_cutoff": "2024-06-30",
-    "context_tokens": 16384,
-    "max_output_tokens": 14745,
-    "modality": "text->text",
-    "capabilities": {
-      "tools": false,
-      "reasoning": false,
-      "structured_output": true
-    },
-    "scores": null,
-    "rates": [
-      [
-        "Standard",
-        {
-          "input": "0.07000000",
-          "output": "0.14000000",
-          "cache_read": null,
-          "cache_write": null,
-          "tiers": [],
-          "promo": null,
-          "cache_write_1h": null
-        }
-      ]
-    ],
-    "provenance": "Aggregate",
-    "listed_on": "2025-01-10",
-    "retires_on": "2026-12-31",
-    "open_weights": true,
-    "hf_id": "microsoft/phi-4",
-    "reasoning_mandatory": false
-  },
-  {
     "key": "minimax/minimax-m2.5",
     "display_name": "MiniMax M2.5",
     "vendor_key": "minimax",
@@ -5866,58 +5826,6 @@
     "open_weights": false,
     "hf_id": null,
     "reasoning_mandatory": true
-  },
-  {
-    "key": "mistralai/codestral-2508",
-    "display_name": "Codestral 2508",
-    "vendor_key": "mistralai",
-    "vendor_name": "Mistral AI",
-    "released": {
-      "year": 2025,
-      "month": 8
-    },
-    "knowledge_cutoff": "2025-03-31",
-    "context_tokens": 256000,
-    "max_output_tokens": 204800,
-    "modality": "text+file->text",
-    "capabilities": {
-      "tools": true,
-      "reasoning": false,
-      "structured_output": true
-    },
-    "scores": null,
-    "rates": [
-      [
-        "Standard",
-        {
-          "input": "0.3000000",
-          "output": "0.9000000",
-          "cache_read": "0.03000000",
-          "cache_write": null,
-          "tiers": [],
-          "promo": null,
-          "cache_write_1h": null
-        }
-      ],
-      [
-        "Batch",
-        {
-          "input": "0.15000000",
-          "output": "0.45000000",
-          "cache_read": "0.015000000",
-          "cache_write": null,
-          "tiers": [],
-          "promo": null,
-          "cache_write_1h": null
-        }
-      ]
-    ],
-    "provenance": "Aggregate",
-    "listed_on": "2025-08-01",
-    "retires_on": "2026-12-31",
-    "open_weights": false,
-    "hf_id": null,
-    "reasoning_mandatory": false
   },
   {
     "key": "mistralai/ministral-14b-2512",
@@ -10256,7 +10164,7 @@
         {
           "input": "0.0296000000",
           "output": "0.136000000",
-          "cache_read": null,
+          "cache_read": "0.0148000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -10348,7 +10256,7 @@
         {
           "input": "0.024000000",
           "output": "0.112000000",
-          "cache_read": null,
+          "cache_read": "0.012000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -12478,9 +12386,9 @@
       [
         "Batch",
         {
-          "input": "0.16000000",
-          "output": "2.000000",
-          "cache_read": "0.04000000",
+          "input": "0.12000000",
+          "output": "1.5000000",
+          "cache_read": "0.03000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -12734,9 +12642,9 @@
       [
         "Standard",
         {
-          "input": "0.06000000",
-          "output": "0.36000000",
-          "cache_read": "0.003000000",
+          "input": "0.02000000",
+          "output": "0.15000000",
+          "cache_read": null,
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -12902,7 +12810,7 @@
     },
     "knowledge_cutoff": "2026-06-30",
     "context_tokens": 1048576,
-    "max_output_tokens": 131072,
+    "max_output_tokens": 943718,
     "modality": "text->text",
     "capabilities": {
       "tools": true,
@@ -12918,9 +12826,9 @@
       [
         "Standard",
         {
-          "input": "0.125000000",
-          "output": "0.4000000",
-          "cache_read": "0.015000000",
+          "input": "0.26000000",
+          "output": "1.000000",
+          "cache_read": "0.04000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
