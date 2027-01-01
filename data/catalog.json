@@ -278,8 +278,8 @@
       [
         "Batch",
         {
-          "input": "0.468000000",
-          "output": "1.403000000",
+          "input": "0.409000000",
+          "output": "1.226000000",
           "cache_read": "0.015000000",
           "cache_write": null,
           "tiers": [],
@@ -3502,10 +3502,10 @@
       [
         "Standard",
         {
-          "input": "0.75000000",
-          "output": "3.75000000",
-          "cache_read": "0.075000000",
-          "cache_write": "0.0416666666666667000000",
+          "input": "1.5000000",
+          "output": "7.5000000",
+          "cache_read": "0.15000000",
+          "cache_write": "0.0833333333333333000000",
           "tiers": [],
           "promo": null,
           "cache_write_1h": null
@@ -3514,10 +3514,10 @@
       [
         "Batch",
         {
-          "input": "0.375000000",
-          "output": "1.875000000",
-          "cache_read": "0.0375000000",
-          "cache_write": "0.0416666666666667000000",
+          "input": "0.75000000",
+          "output": "3.75000000",
+          "cache_read": "0.075000000",
+          "cache_write": "0.0833333333333333000000",
           "tiers": [],
           "promo": null,
           "cache_write_1h": null
@@ -3554,10 +3554,10 @@
       [
         "Standard",
         {
-          "input": "0.75000000",
-          "output": "3.75000000",
-          "cache_read": "0.075000000",
-          "cache_write": "0.0416666666666667000000",
+          "input": "1.5000000",
+          "output": "7.5000000",
+          "cache_read": "0.15000000",
+          "cache_write": "0.0833333333333333000000",
           "tiers": [],
           "promo": null,
           "cache_write_1h": null
@@ -3566,10 +3566,10 @@
       [
         "Batch",
         {
-          "input": "0.375000000",
-          "output": "1.875000000",
-          "cache_read": "0.0375000000",
-          "cache_write": "0.0416666666666667000000",
+          "input": "0.75000000",
+          "output": "3.75000000",
+          "cache_read": "0.075000000",
+          "cache_write": "0.0833333333333333000000",
           "tiers": [],
           "promo": null,
           "cache_write_1h": null
@@ -3606,10 +3606,10 @@
       [
         "Standard",
         {
-          "input": "0.825000000",
-          "output": "4.125000000",
-          "cache_read": "0.0825000000",
-          "cache_write": "0.0416666666666667000000",
+          "input": "1.65000000",
+          "output": "8.25000000",
+          "cache_read": "0.165000000",
+          "cache_write": "0.0833333333333333000000",
           "tiers": [],
           "promo": null,
           "cache_write_1h": null
@@ -3618,10 +3618,10 @@
       [
         "Batch",
         {
-          "input": "0.375000000",
-          "output": "1.875000000",
-          "cache_read": "0.0375000000",
-          "cache_write": "0.0416666666666667000000",
+          "input": "0.75000000",
+          "output": "3.75000000",
+          "cache_read": "0.075000000",
+          "cache_write": "0.0833333333333333000000",
           "tiers": [],
           "promo": null,
           "cache_write_1h": null
@@ -7754,7 +7754,7 @@
     ],
     "provenance": "Aggregate",
     "listed_on": "2025-11-13",
-    "retires_on": null,
+    "retires_on": "2027-04-01",
     "open_weights": false,
     "hf_id": null,
     "reasoning_mandatory": false
@@ -8098,7 +8098,7 @@
     ],
     "provenance": "Aggregate",
     "listed_on": "2026-02-24",
-    "retires_on": null,
+    "retires_on": "2027-04-01",
     "open_weights": false,
     "hf_id": null,
     "reasoning_mandatory": false
@@ -8308,7 +8308,7 @@
     ],
     "provenance": "Aggregate",
     "listed_on": "2026-03-17",
-    "retires_on": null,
+    "retires_on": "2027-04-01",
     "open_weights": false,
     "hf_id": null,
     "reasoning_mandatory": false
@@ -10282,7 +10282,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 131072,
-    "max_output_tokens": 65536,
+    "max_output_tokens": 117964,
     "modality": "text->text",
     "capabilities": {
       "tools": true,
@@ -10294,9 +10294,9 @@
       [
         "Standard",
         {
-          "input": "0.17000000",
-          "output": "0.36000000",
-          "cache_read": "0.09000000",
+          "input": "0.07000000",
+          "output": "0.2000000",
+          "cache_read": null,
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -11622,7 +11622,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 262144,
-    "max_output_tokens": 81920,
+    "max_output_tokens": 65536,
     "modality": "text+image+video->text",
     "capabilities": {
       "tools": true,
@@ -11634,8 +11634,8 @@
       [
         "Standard",
         {
-          "input": "0.26000000",
-          "output": "2.6000000",
+          "input": "0.195000000",
+          "output": "1.56000000",
           "cache_read": null,
           "cache_write": null,
           "tiers": [],
@@ -11956,7 +11956,7 @@
     },
     "knowledge_cutoff": null,
     "context_tokens": 262144,
-    "max_output_tokens": 32768,
+    "max_output_tokens": 81920,
     "modality": "text+image+video->text",
     "capabilities": {
       "tools": true,
@@ -11968,9 +11968,9 @@
       [
         "Standard",
         {
-          "input": "0.45000000",
+          "input": "0.32000000",
           "output": "3.2000000",
-          "cache_read": "0.1000000",
+          "cache_read": null,
           "cache_write": null,
           "tiers": [],
           "promo": null,
@@ -15582,6 +15582,50 @@
           "input": "1.4000000",
           "output": "4.4000000",
           "cache_read": "0.26000000",
+          "cache_write": null,
+          "tiers": [],
+          "promo": null,
+          "cache_write_1h": null
+        }
+      ]
+    ],
+    "provenance": "Aggregate",
+    "listed_on": "2026-12-02",
+    "retires_on": null,
+    "open_weights": true,
+    "hf_id": "zai-org/GLM-5.4",
+    "reasoning_mandatory": true
+  },
+  {
+    "key": "z-ai/glm-5.4:tee",
+    "display_name": "GLM 5.4 (TEE)",
+    "vendor_key": "z-ai",
+    "vendor_name": "Z.ai",
+    "released": {
+      "year": 2026,
+      "month": 12
+    },
+    "knowledge_cutoff": null,
+    "context_tokens": 262144,
+    "max_output_tokens": 131072,
+    "modality": "text+image+video->text",
+    "capabilities": {
+      "tools": true,
+      "reasoning": true,
+      "structured_output": true
+    },
+    "scores": {
+      "intelligence": 37,
+      "coding": null,
+      "agentic": null
+    },
+    "rates": [
+      [
+        "Standard",
+        {
+          "input": "1.4000000",
+          "output": "4.4000000",
+          "cache_read": "0.25998000000",
           "cache_write": null,
           "tiers": [],
           "promo": null,
