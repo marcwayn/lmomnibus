@@ -1,4 +1,4 @@
-{"asOf":"2027-01-01","models":{
+{"asOf":"2027-01-02","models":{
 "aion-labs/aion-rp-llama-3.1-8b":{"status":"open","licence":"custom","licenceLabel":"Llama 3.1 licence","total":8030261248,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "amazon/ergo-1.0":{"status":"open","licence":"unclassified","licenceLabel":"amazon-ergo-open-weight-license","total":1105550933760,"active":38709216248,"moe":true,"gated":false,"native":"mxfp4"},
 "amazon/ergo-1.0:tee":{"status":"open","licence":"unclassified","licenceLabel":"amazon-ergo-open-weight-license","total":1105550933760,"active":38709216248,"moe":true,"gated":false,"native":"mxfp4"},
@@ -128,6 +128,7 @@
 "rekaai/reka-edge":{"status":"open","licence":"unclassified","licenceLabel":"reka-edge-2603-license","total":7128509568,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "rekaai/reka-flash-3":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":20905482240,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "ricursiveai/ripple-65b-preview":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":64782689360,"active":null,"moe":false,"gated":false,"native":"bf16"},
+"river/river-1-base":{"status":"open","licence":"unclassified","licenceLabel":"river-open-model-license","total":2661500656025,"active":-205181523345,"moe":true,"gated":false,"native":"bf16"},
 "sao10k/l3-lunaris-8b":{"status":"open","licence":"custom","licenceLabel":"Llama 3 licence","total":8030261248,"active":null,"moe":false,"gated":false,"native":"bf16"},
 "stepfun/step-3.7-flash":{"status":"open","licence":"permissive","licenceLabel":"Apache-2.0","total":201365316160,"active":12012489792,"moe":true,"gated":false,"native":"bf16"},
 "stepfun/step-5":{"status":"unverified","licence":"unclassified","licenceLabel":"no licence named","total":0,"active":null,"moe":false,"gated":false,"native":"bf16"},
